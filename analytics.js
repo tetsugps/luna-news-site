@@ -10,6 +10,11 @@
   let enabled = false;
   let started = false;
   let readArticle = false;
+  let testing = new URLSearchParams(location.search).get('luna_test') === '1';
+  try {
+    if (testing) sessionStorage.setItem('luna-analytics-test', '1');
+    else testing = sessionStorage.getItem('luna-analytics-test') === '1';
+  } catch {}
   const safeLocation = () => {
     const u = new URL(location.origin + location.pathname);
     const query = new URLSearchParams(location.search);
@@ -31,7 +36,6 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('consent', 'default', {analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     window.gtag('js', new Date());
-    const testing = new URLSearchParams(location.search).get('luna_test') === '1';
     window.gtag('config', id, {allow_google_signals:false,allow_ad_personalization_signals:false,cookie_domain:'none',cookie_expires:5184000,page_location:safeLocation(),page_referrer:document.referrer ? new URL(document.referrer).origin + '/' : '',...(testing ? {debug_mode:true} : {})});
     const script = document.createElement('script');
     script.async = true;

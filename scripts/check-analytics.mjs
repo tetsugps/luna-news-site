@@ -9,9 +9,9 @@ const document={referrer:'https://www.instagram.com/?private=email@example.com',
   createElement:()=>({}),addEventListener:()=>{},querySelector:s=>s.startsWith('meta')?{content:'G-TEST123'}:s==='#analytics-choice'?banner:s==='[data-analytics-status]'?status:null,
   querySelectorAll:()=>controls};
 Object.defineProperty(document,'cookie',{get:()=> '_ga=old',set:v=>cookieWrites.push(v)});
-const window={};
+const window={};const session=new Map();const sessionStorage={getItem:k=>session.get(k),setItem:(k,v)=>session.set(k,v)};
 vm.runInNewContext(source,{window,document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},
-  URL,URLSearchParams,location:{origin:'https://luna.example',pathname:'/articles/test/',hostname:'luna.example',search:'?utm_source=instagram&utm_medium=social&email=secret@example.com&q=private&luna_test=1'},Date});
+  sessionStorage,URL,URLSearchParams,location:{origin:'https://luna.example',pathname:'/articles/test/',hostname:'luna.example',search:'?utm_source=instagram&utm_medium=social&email=secret@example.com&q=private&luna_test=1'},Date});
 assert.equal(banner.hidden,false);assert.equal(scripts.length,0,'No Google request before consent');
 listeners.denied();assert.equal(scripts.length,0);assert.equal(banner.hidden,true);
 listeners.granted();assert.equal(scripts.length,1);
@@ -24,4 +24,7 @@ listeners.denied();assert.equal(window['ga-disable-G-TEST123'],true);assert.ok(c
 listeners.granted();assert.equal(scripts.length,1,'Regrant does not duplicate tag');
 assert.equal(window['ga-disable-G-TEST123'],false);
 assert.equal(Array.from(window.dataLayer.at(-1))[2].analytics_storage,'granted');
+const nextWindow={};
+vm.runInNewContext(source,{window:nextWindow,document,sessionStorage,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},URL,URLSearchParams,Date,location:{origin:'https://luna.example',pathname:'/articles/next/',hostname:'luna.example',search:''}});
+assert.equal(nextWindow.dataLayer.map(e=>Array.from(e)).find(e=>e[0]==='config')[2].debug_mode,true,'Test marker survives article navigation');
 console.log('PASS: no analytics before consent, denial/revocation/regrant, URL sanitization, ad features disabled.');
