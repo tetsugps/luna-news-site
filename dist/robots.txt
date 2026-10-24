@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://luna-news-jp.nifty-goose-4900.chatgpt.site/sitemap.xml
+Sitemap: https://luna-news-jp.tetsugps.chatgpt.site/sitemap.xml

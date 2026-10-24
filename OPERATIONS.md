@@ -4,7 +4,7 @@
 
 ## 対象と時間
 
-- 本番：https://luna-news-jp.nifty-goose-4900.chatgpt.site/
+- 本番：https://luna-news-jp.tetsugps.chatgpt.site/
 - Sites project：`appgprj_6ada3cc88f6481919f838c3f25319a8b`。公開範囲はpublicを維持。
 - このフォルダーは親動画リポジトリから独立したGitリポジトリ。既存Sitesのソース同期手順を使う。
 - Codexのこの会話に紐づくheartbeat `luna-news`：毎日17:30 Asia/Tokyo、有効。別の配信監視タスク `ai-2` と重複させず、SNS配信の変更や通知メール送信は行わない。
@@ -31,12 +31,12 @@ GA4の計測IDとSearch Console確認タグは公開用設定 `analytics-config.
 
 - Analytics account `413303642`、property `560577022`（LUNA NEWS Web）、stream `16192340260`、measurement `G-MFK6VWWXER`。
 - 管理/ホーム：https://analytics.google.com/analytics/web/#/a413303642p560577022/reports/intelligenthome
-- Search Console URL-prefix：`https://luna-news-jp.nifty-goose-4900.chatgpt.site/`。確認タグを削除しない。
+- Search Console URL-prefix：`https://luna-news-jp.tetsugps.chatgpt.site/`。確認タグを削除しない。
 - 拡張計測は無効。ページビューとサイトが送る限定イベントだけを使う。
 
 前日と直近7日について、ユーザー/セッション/表示回数、流入元、記事別閲覧、`reel_article_open`、`article_read`、Search Consoleの検索表示/クリック/CTR/ページを可能な範囲で記録する。標準レポートの集計待ちと未取得を0から区別する。計測は同意した訪問だけなので総訪問数ではない。iframe内の動画再生はGA4で直接追跡しない。`article_read` は本文末の補足欄の表示であり、実際の読了を保証しない。
 
-アクセス解析は許可後だけ読み込む。広告利用・Googleシグナルは無効、検索語と余分なURLクエリは送らない。プライバシーページから撤回可能。検証訪問は `?luna_test=1` でdebug扱いにし、集客成果に含めない。可能ならGA4で開発者トラフィック除外を有効化した状態を維持する。
+アクセス解析は許可後だけ読み込む。広告利用・Googleシグナルは無効、検索語と余分なURLクエリは送らない。プライバシーページから撤回可能。検証訪問は `?luna_test=1` でdebug扱いにし、集客成果に含めない。GA4のテストフィルタ Luna development traffic で検証アクセスを識別し、通常の集客評価では「テスト データフィルタ名」による除外比較を使う。フィルタの状態はテストで、データを破棄しない。
 
 `.operations/YYYY-MM-DD.json` に確認時刻・対象期間・取得した集計・未取得理由・追加記事・変更1点・仮説・検証方法・デプロイID・次回比較日を保存する。個別訪問者情報は保存しない。1回に改善する仮説は原則1つ。記事追加を別にすると、例として関連リンク、見出し、記事説明、検索、表示速度のいずれか。低PVの短期変動だけで改善成功と断定しない。検索登録や集客の成果は実際の数字で評価する。
 

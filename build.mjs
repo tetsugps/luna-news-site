@@ -4,7 +4,7 @@ import {articles as guides} from './content.mjs';
 import {reelArticles} from './reel-articles.mjs';
 import {renderReelFinder, renderReelEmbed, reelImage} from './reels.mjs';
 const articles = [...reelArticles, ...guides];
-const origin = 'https://luna-news-jp.nifty-goose-4900.chatgpt.site';
+const origin = 'https://luna-news-jp.tetsugps.chatgpt.site';
 const analyticsConfig=JSON.parse(fs.readFileSync('analytics-config.json','utf8'));
 if(analyticsConfig.measurementId&&!/^G-[A-Z0-9]+$/.test(analyticsConfig.measurementId))throw new Error('Invalid GA4 measurement ID');
 const analyticsHead=analyticsConfig.measurementId?`<meta name="ga4-measurement-id" content="${analyticsConfig.measurementId}"><link rel="stylesheet" href="/analytics.css"><script src="/analytics.js" defer></script>`:'';

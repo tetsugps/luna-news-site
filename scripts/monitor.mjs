@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const origin='https://luna-news-jp.nifty-goose-4900.chatgpt.site';
+const origin='https://luna-news-jp.tetsugps.chatgpt.site';
 const expected=JSON.parse(fs.readFileSync(path.join(root,'dist/reels-manifest.json'),'utf8'));
 const config=JSON.parse(fs.readFileSync(path.join(root,'analytics-config.json'),'utf8'));
 const checks=[];
