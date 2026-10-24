@@ -2,3 +2,5 @@ node_modules/
 .sites/
 *.tar.gz
 *.tar
+.operations/
+scripts/__pycache__/
