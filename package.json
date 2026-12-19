@@ -1,1 +1,13 @@
-{"name":"luna-news-site","private":true,"type":"module","scripts":{"build":"node build.mjs","check":"node check.mjs","dev":"node serve.mjs"}}
+{
+  "name": "luna-news-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs",
+    "dev": "node serve.mjs",
+    "audit": "node scripts/audit-articles.mjs",
+    "test": "node --test scripts/audit-articles.test.mjs",
+    "thumbs": "python scripts/make-thumbs.py"
+  }
+}

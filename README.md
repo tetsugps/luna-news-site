@@ -39,3 +39,17 @@ GA4を同意した訪問だけに読み込む方式で導入。詳細は `OPERAT
 ## 日次運用
 
 毎日17:30（日本時間）のCodexタスクでサイトの監視、新規公開リールと記事の対応、集客改善を実施。`OPERATIONS.md` に対象・計測先・確認手順・公開条件を保存。`node scripts/monitor.mjs` は本番HTTP確認、`python scripts/reel-candidates.py` はLuna本人と配信ログを照合した未反映候補抽出、`node scripts/check-analytics.mjs` は同意制御の確認。無人実行にはPC/Codex・認証・接続が利用できる必要がある。
+
+
+## 品質チェック（第4ラウンド追加）
+
+```powershell
+python scripts/make-thumbs.py   # リール表紙の540px版（srcset用）を生成
+node build.mjs
+node check.mjs                  # リンク・OGP・JSON-LD・sitemap/RSS整合・alt・404 noindex
+node scripts/audit-articles.mjs # 重複・出典明記・資料日付と公開日の整合（生成パイプライン側）
+node --test scripts/audit-articles.test.mjs
+```
+
+CSSは `dist/site.css` に1ファイル化。記事ページにはArticle＋BreadcrumbList、
+トップにはWebSite＋OrganizationのJSON-LDを出力する。
