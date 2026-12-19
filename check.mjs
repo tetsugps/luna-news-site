@@ -31,4 +31,6 @@ assert.equal((feed.match(/<item>/g)||[]).length,articles.length,'feed item count
 for(const a of articles)assert.ok(feed.includes(`<guid isPermaLink="true">${origin}/articles/${a.slug}/</guid>`),`feed guid ${a.slug}`);
 assert.ok(fs.existsSync(path.join(root,'site.css')),'site.css bundle');
 for(const a of reelArticles)assert.ok(fs.existsSync(path.join(root,'assets/reels',a.reel.id+'-540.jpg')),`thumb ${a.reel.id}`);
+// round5: every page declares charset/viewport and a non-empty title
+for(const f of html){const text=fs.readFileSync(f,'utf8');assert.match(text,/<meta charset=/i,f);assert.match(text,/<meta name="viewport" content="[^"]*width=device-width/,f);assert.match(text,/<title>[^<]+<\/title>/,f);assert.ok(!/user-scalable=no|maximum-scale=1/.test(text),`zoom disabled in ${f}`);}
 console.log(`PASS: ${html.length} HTML pages, ${links} internal links/assets, ${articles.length} sourced articles, metadata and structured data.`);
