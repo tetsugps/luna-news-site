@@ -1,0 +1,1 @@
+{"name": "luna-news-site", "private": true, "type": "module", "scripts": {"build": "node build.mjs", "check": "node check.mjs", "audit": "node scripts/audit.mjs", "dev": "node serve.mjs", "audit:articles": "node scripts/audit-articles.mjs"}}
