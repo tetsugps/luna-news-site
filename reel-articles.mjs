@@ -4426,5 +4426,63 @@ export const reelArticles = [
         "url": "https://www.arabnews.com/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests-3017142"
       }
     ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-21",
+    "confirmedOn": "2026-12-21",
+    "read": "3分",
+    "slug": "malaysia-barisan-nasional-withdraws-support-anwar-2026-12-21",
+    "category": "国際情勢",
+    "title": "マレーシア与党連合BNがアンワール政権支持を撤回。閣僚全員辞任へ、過半数は維持の見通し",
+    "description": "12月21日夕方のリールから。マレーシアのバリアンナショナル（BN）がアンワール首相への信任を失ったとして連立を離脱した件について、理由と議会の勢力図、早期選挙の可能性を整理します。",
+    "sourceDate": "Al Jazeera・Nikkei Asia・Channel News Asia：2026年12月21日",
+    "reel": {
+      "id": "DhM5FzJhi5r",
+      "title": "マレーシア・バリアンナショナルがアンワール政権支持撤回",
+      "date": "2026-12-21",
+      "slot": "夕方",
+      "contentId": "d7b8e6bd-7fcc-493f-b3d3-8f263be7123b"
+    },
+    "correction": "補足：BNの閣僚・副大臣は辞任を決めたと発表されましたが、辞任が正式に受理・発効した段階とは分けて読む必要があります。またBN離脱後もアンワール首相は下院で過半数を維持する見通しと報じられており、政権が直ちに崩壊するわけではありません。副首相交代の計画はBN側の主張で、アンワール首相側の確認は取れていません。確認日：2026年12月21日。",
+    "points": [
+      "マレーシアの与党連合バリアンナショナル（BN）は12月21日、アンワール首相への信任を失ったとして統一政府への支持を撤回し、BNの閣僚・副大臣全員が辞任すると発表した。",
+      "BNのザヒド議長は、アンワール首相が自分を副首相から交代させる計画を進めていたと主張し、連立合意への違反だと批判した。",
+      "BNの30議席が離れてもアンワール首相は126議席の支持を保ち過半数を維持する見通しだが、早期総選挙の可能性が浮上している。"
+    ],
+    "sections": [
+      [
+        "何が発表された？",
+        "マレーシアの与党連合バリアンナショナル（BN）は12月21日、統一政府への支持を撤回し、アンワール・イブラヒム首相への信任を失ったと発表しました。BN議長で副首相のザヒド・ハミディ氏は、BNの閣僚・副大臣全員が辞任することで合意したと述べました。BNには、かつて長く政権を担った統一マレー人国民組織（UMNO）が含まれます。2022年11月の総選挙でどの陣営も過半数を取れなかった結果生まれた、アンワール氏の希望連盟（PH）と長年のライバルBNとの連立が、約4年で崩れることになります。"
+      ],
+      [
+        "離脱の理由",
+        "ザヒド氏は、アンワール首相がUMNO幹部に電話し、ザヒド氏に代えてその幹部を副首相に任命するよう国王に助言すると伝えたと主張しました。宣誓式は12月22日に予定されていたとも述べています。ザヒド氏はこれを、閣僚人事は各党指導部の合意が必要だと定めた2022年の統一政府形成合意の第5条・第9条への違反だと批判しました。ただし、この交代計画についてアンワール首相側の確認は報じられておらず、BN側の主張として読む必要があります。ザヒド氏は12月19日には離脱のうわさを否定し、任期満了まで政権を支えると述べていました。"
+      ],
+      [
+        "議会の勢力図",
+        "アンワール首相はBN離脱前、下院222議席のうち156議席の支持を得ていました。BNの30議席が離れても126議席が残り、欠員4を除く現有218議席の過半数を維持する見通しです。さらに、任期満了まで首相を支えると約束した野党・無所属議員13人もいます。一方で、残る支持議員のうちマレー人は37人にとどまるとの指摘もあり、多数派民族の支持基盤の弱さが今後の政局の焦点になるとみられています。"
+      ],
+      [
+        "今後の確認点",
+        "マレーシアの次期総選挙は2028年2月までに実施する必要がありますが、アンワール首相が早期に解散・総選挙に踏み切る可能性が浮上しています。今後は、BN閣僚の辞任が正式に発効するか、後任人事がどうなるか、首相が議会で信任を改めて確認するかが焦点です。連立の組み替えが進めば、政権の政策運営にも影響が出る可能性があります。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月21日。BNの発表と議席数はAl Jazeera、Nikkei Asia、Channel News Asiaの2026年12月21日付報道によります。副首相交代の計画はBN側の主張で、辞任の発効や後任人事は今後の公式発表で変わる可能性があります。",
+    "sources": [
+      {
+        "name": "Al Jazeera｜Key political coalition pulls support for Malaysia PM Anwar Ibrahim（2026年12月21日・英語）",
+        "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+      },
+      {
+        "name": "Nikkei Asia｜Anwar's key ally BN pulls out of Malaysia's ruling coalition（2026年12月21日・英語）",
+        "url": "https://asia.nikkei.com/politics/anwar-s-key-ally-bn-pulls-out-of-malaysia-s-ruling-coalition"
+      },
+      {
+        "name": "Channel News Asia｜Malaysia’s BN pulls support for PM Anwar, citing loss of confidence in his leadership（2026年12月21日・英語）",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701"
+      }
+    ]
   }
 ];
