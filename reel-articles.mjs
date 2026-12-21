@@ -4310,5 +4310,121 @@ export const reelArticles = [
         "url": "https://www.swissinfo.ch/spa/ecuador-busca-a-17-desaparecidos-por-el-ni%C3%B1o-y-refuerza-ayuda-a-afectados-por-las-lluvias/92572500"
       }
     ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-21",
+    "confirmedOn": "2026-12-21",
+    "read": "3分",
+    "slug": "india-modi-trade-deals-45-percent-2026-12-21",
+    "category": "経済",
+    "title": "モディ首相「貿易協定で世界経済の45％に門戸」。市場は1,500兆ルピー規模",
+    "description": "12月21日朝のリールから。インドのモディ首相が与党会合で述べた貿易協定の成果について、45％という数字の意味、1,500兆ルピーという市場規模、協定相手の内訳を整理します。",
+    "sourceDate": "The Tribune India・Deccan Herald・The Times of India：2026年12月20日",
+    "reel": {
+      "id": "DhL7Qs0BfZH",
+      "title": "モディ首相、インドの貿易協定で世界経済の45％を開拓",
+      "date": "2026-12-21",
+      "slot": "朝",
+      "contentId": "40f37c54-2c46-4be6-b251-775ecd119df6"
+    },
+    "correction": "訂正・補足：動画の「1500億ルピー規模」は誤りで、モディ首相が述べたのは「1,500 lakh croreルピー」、日本語の単位では約1,500兆ルピー規模の市場です。また「世界経済の45％」は、過去10日間に貿易協定を結んだ相手経済圏が世界経済に占める割合で、インドの輸出が45％増えるという意味ではありません。一部媒体の見出しにある「50％」は「世界の約半分」という言い換えで、首相の発言自体は45％です。確認日：2026年12月21日。",
+    "points": [
+      "モディ首相は12月20日、与党インド人民党（BJP）の全国執行委員会会合で、過去10日間に世界経済の45％を占める経済圏と貿易協定を結んだと述べた。",
+      "協定により開かれた市場は約30か国、1,500 lakh croreルピー（約1,500兆ルピー）規模だと首相は説明した。",
+      "相手は欧州連合（EU）、カナダ、米国が中心で、3経済圏の合計規模は約54兆ドル、インド経済（約4兆ドル）の約14倍とされる。"
+    ],
+    "sections": [
+      [
+        "何が発表された？",
+        "モディ首相は12月20日、ニューデリーで開かれたBJP全国執行委員会の締めくくり演説で、「過去10日間に、世界経済の45％を占める経済圏と貿易協定を結んだ。世界の約半分の経済への門戸がインドに開かれた。約30か国、1,500 lakh croreルピー規模の市場を開いて帰ってきた」と述べました。インドの経済規模は約4兆ドル（370 lakh croreルピー）で、協定相手の3大経済圏の合計は約54兆ドル（5,000 lakh croreルピー）、インドの約14倍だと首相は説明しています。"
+      ],
+      [
+        "協定の相手と中身",
+        "報道によると、インドは12月12日にカナダとの包括的経済連携協定（CEPA）の交渉を終え、米国とは暫定の二国間貿易協定の交渉が実質合意に達し、12月16日にはEUとの自由貿易協定（FTA）にブリュッセルで署名しました。EU市場ではインドの茶・コーヒー・香辛料が無関税となり、農産物の8割超が関税免除の対象になると伝えられています。カナダでも農産物・加工食品の9割が無関税になる見通しです。12月19日の記事で扱ったゴヤル商工相の説明の続報にあたります。"
+      ],
+      [
+        "数字の読み方",
+        "「45％」は協定相手の経済圏が世界経済に占める割合で、インド製品への需要がそのまま45％増えるわけではありません。「1,500 lakh croreルピー」は開かれた市場の大きさを示す政府の表現で、実際の輸出増は各協定の発効時期、品目ごとの関税率、原産地規則の運用で決まります。インドの単位lakh croreは1兆にあたるため、1,500 lakh croreは約1,500兆ルピーです。動画の「1500億ルピー」とは桁が異なります。"
+      ],
+      [
+        "今後の確認点",
+        "今後は、各協定の本文公表と発効の時期、品目別の関税削減スケジュール、インドの輸出が実際にどう伸びるかが焦点です。首相は農家や職人、若者への機会拡大を強調しましたが、国内産業への影響を懸念する声が出るかどうかも含め、発効後の数字で検証する必要があります。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月21日。首相の発言はThe Tribune India、Deccan Herald、The Times of Indiaの2026年12月20日付報道によります。市場規模や経済規模の数字はインド政府・首相の説明に基づくもので、協定の発効と運用で実際の効果は変わります。",
+    "sources": [
+      {
+        "name": "The Tribune India｜Post trade deals, PM Modi says half of world’s markets have opened for Indian farmers, industries（2026年12月20日・英語）",
+        "url": "https://www.tribuneindia.com/news/india/world-is-looking-at-india-with-a-new-outlook-pm-modi-at-bjp-national-executive-meet/"
+      },
+      {
+        "name": "Deccan Herald｜‘Nearly half of global economy now open for India’: PM Modi on recent trade deals（2026年12月20日・英語）",
+        "url": "https://www.deccanherald.com/india/nearly-half-of-global-economy-now-open-for-india-pm-modi-on-recent-trade-deals-4261602"
+      },
+      {
+        "name": "The Times of India｜New trade markets, women’s quota, 25-year roadmap: PM Modi’s big messages at BJP meet（2026年12月20日・英語）",
+        "url": "https://timesofindia.indiatimes.com/india/not-me-people-party-workers-deserve-credit-pm-modi-at-bjps-national-executive-meeting/articleshow/136898111.cms"
+      }
+    ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-21",
+    "confirmedOn": "2026-12-21",
+    "read": "3分",
+    "slug": "israel-eisenkot-condemns-tel-aviv-protest-violence-2026-12-21",
+    "category": "国際情勢",
+    "title": "イスラエル新首相アイゼンコット氏、テルアビブ抗議の暴力化を非難。警察官43人負傷",
+    "description": "12月21日昼のリールから。12月19日夜にテルアビブで起きた反政府デモの暴力化と、アイゼンコット首相の非難、ネタニヤフ前首相側との応酬を整理します。",
+    "sourceDate": "The Hindu・Arab News：2026年12月20日／South China Morning Post：12月21日確認",
+    "reel": {
+      "id": "DhMkdbiN0EZ",
+      "title": "イスラエル首相がテルアビブの抗議行動を非難",
+      "date": "2026-12-21",
+      "slot": "昼",
+      "contentId": "b08240ea-1863-46d8-856a-7e4236ff4a6e"
+    },
+    "correction": "補足：アイゼンコット首相が非難したのは抗議行動そのものではなく、その暴力化です。首相はデモの権利は支持するとしたうえで、「政治的目的のために街頭の暴力をあおるのは非常に危険だ」と述べました。また負傷者数は、警察官43人（うち13人が病院搬送）という警察発表と、抗議参加者を含め60人超とする報道があり、集計対象が異なります。確認日：2026年12月21日。",
+    "points": [
+      "12月19日夜、テルアビブでネタニヤフ前首相の支持者による反政府デモが暴力化し、警察官43人が負傷、45人が逮捕された。",
+      "アイゼンコット首相は12月20日の閣議で、デモの権利は支持するが暴力は越えてはならない一線だと非難した。",
+      "ゴラン治安相はネタニヤフ氏が暴力をあおったと批判し、ネタニヤフ氏はこれに反発するなど、政権交代直後の対立が深まっている。"
+    ],
+    "sections": [
+      [
+        "何が起きた？",
+        "12月19日夜、テルアビブ中心部のカプラン通りとアヤロン高速道路の交差点付近で、ネタニヤフ前首相の支持者らによる大規模な反政府デモが行われました。参加者の一部が高速道路を封鎖し、石や鉄棒、花火などを警察に投げ、火を放つなどして衝突しました。警察は放水車や閃光弾で対応し、警察官43人が負傷してうち13人が病院に運ばれ、45人が逮捕されたと発表しました。救急当局によると、抗議参加者ら約24人も病院に搬送され、負傷者は合計60人を超えると報じられています。"
+      ],
+      [
+        "首相は何を非難した？",
+        "今月就任したばかりのアイゼンコット首相は12月20日の閣議で、デモの権利は支持すると述べたうえで、「政治的な目的を進めるために暴力をあおり、街頭で暴力を見たいと望む者は、非常に危険なことをしている。われわれはこれを許さない」と非難しました。「暴力には屈しない」とも述べ、野党側に責任ある行動を求めています。今回のデモは、アイゼンコット氏が首相に就任して以来最大の反政府デモだったと報じられています。"
+      ],
+      [
+        "政権交代直後の対立",
+        "アイゼンコット氏は12月10日の議会投票で、イスラエル史上最長任期のネタニヤフ氏を退けて首相に就任しました。デモの冒頭、ネタニヤフ氏はビデオ演説で現政権を「テロ支援者の左派政権」と批判し、イスラエルの存続が危ういと訴えていました。ゴラン治安相はネタニヤフ氏が政治的利益のために暴力をあおったと非難し、ネタニヤフ氏はゴラン氏を「ファシスト」と呼び返すなど、双方の応酬が続いています。"
+      ],
+      [
+        "今後の確認点",
+        "今後は、逮捕された45人の処分、負傷者の回復状況、週末ごとに続く抗議行動が再び暴力化するかどうかが焦点です。新政権の支持基盤が固まる前に、野党側の動員がどこまで続くかも、イスラエル政局を見るうえで重要な確認点です。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月21日。デモの経緯と首相の発言はThe Hindu、South China Morning Post、Arab Newsの2026年12月20日付報道によります。負傷者・逮捕者数は警察発表に基づくもので、今後の捜査で変わる可能性があります。",
+    "sources": [
+      {
+        "name": "The Hindu｜Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured（2026年12月20日・英語）",
+        "url": "https://www.thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece"
+      },
+      {
+        "name": "South China Morning Post｜Israel’s new PM condemns anti-government protest that turned violent（2026年12月・英語）",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent"
+      },
+      {
+        "name": "Arab News｜Israel PM vows no ‘surrender’ after violent anti-government protests（2026年12月20日・英語）",
+        "url": "https://www.arabnews.com/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests-3017142"
+      }
+    ]
   }
 ];
