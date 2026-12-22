@@ -4544,6 +4544,10 @@ export const reelArticles = [
       {
         "name": "The Economic Times｜‘World’s 50% economy open to India’: PM Modi touts trade pacts at BJP meet（2026年12月21日更新・英語）",
         "url": "https://economictimes.indiatimes.com/news/india/worlds-50-economy-open-to-india-pm-modi-touts-trade-pacts-worth-rs-15-lakh-crore-at-bjp-meet/articleshow/136898534.cms"
+      },
+      {
+        "name": "LUNA NEWS｜前日の記事：モディ首相「貿易協定で世界経済の45％に門戸」。市場は1,500兆ルピー規模",
+        "url": "/articles/india-modi-trade-deals-45-percent-2026-12-21/"
       }
     ]
   },
@@ -4598,6 +4602,68 @@ export const reelArticles = [
       {
         "name": "Dubai Eye 103.8（WAM）｜UAE launches fourth scientific expedition to Antarctica（2026年12月21日・英語）",
         "url": "https://www.dubaieye1038.com/news/local/uae-launches-fourth-scientific-expedition-to-antarctica/"
+      }
+    ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-22",
+    "confirmedOn": "2026-12-22",
+    "read": "3分",
+    "slug": "fiji-general-election-constitutional-referendum-2027-2026-12-22",
+    "category": "国際情勢",
+    "title": "フィジー、2027年2月3日に総選挙と憲法国民投票を同日実施。史上初の同時投票",
+    "description": "12月22日夕方のリールから。フィジー大統領が総選挙と憲法改正国民投票の令状を発した経緯、投票日と設問、議会解散から投票までの日程を整理します。",
+    "sourceDate": "フィジー政府・フィジー選挙管理委員会：2026年12月21日／Reuters・The Fiji Times：12月22日",
+    "reel": {
+      "id": "DhPd2mLFCIm",
+      "title": "フィジー大統領が総選挙と憲法改正 referendum 発表",
+      "date": "2026-12-22",
+      "slot": "夕方",
+      "contentId": "b8e41c08-c94e-4618-8a0c-76a1396cccb7"
+    },
+    "correction": "補足：動画の「referendum」は国民投票のことで、冒頭の「大統領はに」は言い間違いです。投票日は「来年」ではなく2027年2月3日（水曜日）と確定しており、大統領が総選挙と国民投票の令状を発したのは12月21日です。議会はランブカ首相の助言により12月20日に解散しました。確認日：2026年12月22日。",
+    "points": [
+      "フィジーのララバラヴ大統領は12月21日、総選挙と国民投票の令状を発し、どちらも2027年2月3日に投票すると決めた。",
+      "国民投票では、2013年憲法を2026年憲法改正法案で置き換えることに賛成かどうかを問う。フィジー史上初の国民投票で、総選挙との同日実施も初めてだ。",
+      "総選挙では議員55人を選び、立候補の締め切りは2027年1月4日正午。議会は12月20日に解散した。"
+    ],
+    "sections": [
+      [
+        "何が決まった？",
+        "フィジーのラトゥ・ナイカマ・ララバラヴ大統領は12月21日、2027年総選挙と国民投票の令状を発しました。投票はどちらも2027年2月3日（水曜日）に行われます。選挙管理委員会によると、フィジーで国民投票が行われるのは史上初めてで、総選挙と同日に実施されるのも初めてです。有権者は投票用紙を2枚受け取り、議員の選択と憲法の是非をそれぞれ秘密投票で決めます。"
+      ],
+      [
+        "国民投票で何を問う？",
+        "設問は「2026年憲法改正法案（法案第32号）が2013年憲法に置き換わることに賛成しますか」で、賛成か反対かで答えます。この法案は12月17日に議会の第三読会を議員35人の支持で通過し、議長が12月19日に大統領へ正式に通知しました。現行憲法第160条3項により国民投票が必要とされ、今回の令状発付につながりました。憲法を置き換えるかどうかを国民が直接決める点が、今回の最大の焦点です。"
+      ],
+      [
+        "議会解散から投票までの日程",
+        "議会はランブカ首相の助言を受け、12月20日に解散しました。総選挙では議員55人を選び、立候補の受付締め切りは2027年1月4日正午です。選挙結果を大統領へ報告する期限は総選挙が2027年2月17日、国民投票が3月3日とされています。有権者名簿は12月21日午後6時に締め切られました。選挙管理委員会とフィジー選挙局が、2つの投票を独立・透明に運営するとしています。"
+      ],
+      [
+        "今後の確認点",
+        "今後は、国民投票の運動期間や推進団体の登録ルールの公表、各党の候補者と憲法改正への賛否の訴え、投票率が焦点です。フィジーは2006年のクーデター後、2013年憲法の下で2014年に選挙へ復帰した経緯があり、その憲法自体を置き換えるかどうかが問われる歴史的な投票になります。大統領は政党や候補者、有権者に平和的な選挙戦を呼びかけています。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月22日。令状発付と日程はフィジー政府と選挙管理委員会の2026年12月21日付発表、ReutersとThe Fiji Timesの12月22日付報道によります。運動期間などの詳細は選挙管理委員会の今後の発表で変わる可能性があります。",
+    "sources": [
+      {
+        "name": "フィジー政府｜President Ratu Naiqama T. Lalabalavu’s speech at the issuance of the writs for the 2027 General Election and National Referendum（2026年12月21日・英語）",
+        "url": "https://www.fiji.gov.fj/his-excellency-the-president-ratu-wiliame-katoniveres-speech-at-the-issuance-of-the-writs-for-the-2027-general-election-and-national-referendum/"
+      },
+      {
+        "name": "フィジー選挙管理委員会｜Announcement of the issue of writ for the General Election and writ for National Referendum（2026年12月21日・英語）",
+        "url": "https://www.electoralcommission.org.fj/statement-by-the-chairperson-of-the-electoral-commission-justice-usaia-ratuvili-chairperson-electoral-commission-republic-of-fiji-announcement-of-the-issue-of-writ-for-the-general-election-and-wr/"
+      },
+      {
+        "name": "Reuters｜Fiji set to vote on new government on February 3（2026年12月22日・英語）",
+        "url": "https://www.reuters.com/world/asia-pacific/fiji-set-vote-new-government-february-3-2026-12-22/"
+      },
+      {
+        "name": "The Fiji Times｜Double poll date confirmed（2026年12月22日・英語）",
+        "url": "https://www.fijitimes.com.fj/double-poll-date-confirmed/"
       }
     ]
   }
