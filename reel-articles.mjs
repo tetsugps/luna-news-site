@@ -4484,5 +4484,121 @@ export const reelArticles = [
         "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701"
       }
     ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-22",
+    "confirmedOn": "2026-12-22",
+    "read": "3分",
+    "slug": "india-modi-winter-session-trade-deals-2026-12-22",
+    "category": "経済",
+    "title": "モディ首相、国会冬季会期の冒頭でも貿易協定を強調。「人口の半分」と「世界経済の約半分」",
+    "description": "12月22日朝のリールから。モディ首相が12月21日の国会冬季会期冒頭で、米国・EU・カナダとの3協定と女性議席留保を並べて語った内容と、前日記事との違いを整理します。",
+    "sourceDate": "インド政府広報局（PIB）・Moneycontrol・The Hindu BusinessLine：2026年12月21日",
+    "reel": {
+      "id": "DhOgDveh9cO",
+      "title": "モディ首相、インドの貿易協定で世界の半分の経済にアクセス",
+      "date": "2026-12-22",
+      "slot": "朝",
+      "contentId": "2ec6b57a-6650-4f4a-b97f-3209546fdbe8"
+    },
+    "correction": "補足：12月21日に新しい貿易協定が結ばれたわけではありません。首相が国会冬季会期の冒頭で、前日に与党会合で語った米国・EU・カナダとの3協定の成果を改めて強調したもので、12月21日朝のリール記事の続報です。「世界の半分」は首相の言う「約半分」で、前日の発言では協定相手経済圏は世界経済の45％とされています。また米国・カナダ分は交渉の実質合意・終了の段階で、正式署名と実施はこれからと報じられています。確認日：2026年12月22日。",
+    "points": [
+      "モディ首相は12月21日、国会冬季会期の開始前にメディアへ語り、3つの貿易協定で世界経済の約半分を占める経済圏への貿易の道が開けたと述べた。",
+      "首相は、人口の半分にあたる女性への議席留保という民主主義の成果と、世界経済の約半分への門戸という経済の成果を並べて強調した。",
+      "世界的な不確実性の中でもインドは約8％の成長を続けているとし、協定が貿易拡大と雇用創出につながるとの見方を示した。"
+    ],
+    "sections": [
+      [
+        "何が語られた？",
+        "モディ首相は12月21日、国会冬季会期の開始を前にメディアへ語り、「3つの協定により、世界経済の約半分を占める経済圏との新たな貿易の道が開けた。貿易が拡大し、雇用創出が加速すると確信している」と述べました。冬季会期は12月30日まで続く予定で、首相は議員らに建設的な議論と重要な決定を求めました。動画の「世界の半分の経済にアクセスできるようになった」は、この発言を短くまとめたものです。"
+      ],
+      [
+        "「2つの半分」の意味",
+        "首相は今回、2つの「半分」を対にして語りました。1つは、議会が女性に立法機関の議席の33％を留保する決定をし、人口の半分に大きな権利を与えたという民主主義（ロクタントラ）の成果です。もう1つは、経済（アルタタントラ）の面で世界経済の約半分への門戸が開き、長く閉ざされていた貿易の扉が開いたという主張です。「努力は地元で、市場は世界で」という言葉も添えられました。"
+      ],
+      [
+        "前日の記事との関係",
+        "協定そのものは、12月21日朝のリールで扱ったものと同じ3件です。カナダとの包括的経済連携協定は12月12日に交渉が終わり、米国とは12月15日に暫定の二国間貿易協定の交渉が実質合意に達し、EUとは12月16日に自由貿易協定へ署名したと報じられています。ただし米国・カナダ分は正式署名と実施がこれからで、「アクセスできるようになった」と言える段階は協定ごとに異なります。市場規模や45％という数字の読み方は前日の記事で整理したとおりです。"
+      ],
+      [
+        "今後の確認点",
+        "今後は、米国・カナダ協定の正式署名と発効の時期、冬季会期で協定関連の議論がどう進むか、輸出と雇用への実際の効果が数字に表れるかが焦点です。約8％という成長率の主張も、今後公表される経済指標で検証する必要があります。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月22日。首相の発言はインド政府広報局（PIB）、Moneycontrol、The Hindu BusinessLineの2026年12月21日付報道によります。協定の効果や成長率に関する数字は首相・政府の説明に基づくもので、発効と運用で実際の効果は変わります。",
+    "sources": [
+      {
+        "name": "インド政府広報局（PIB）｜May the Winter Session of Parliament be productive（2026年12月21日・英語）",
+        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352245&reg=48&lang=2"
+      },
+      {
+        "name": "Moneycontrol｜India growing at 8%, trade deals unlock access to 50% of global economy: PM Modi ahead of Winter Session（2026年12月21日・英語）",
+        "url": "https://www.moneycontrol.com/news/india/india-growing-at-8-trade-deals-unlock-access-to-50-of-global-economy-pm-modi-ahead-of-winter-session-14108235.html"
+      },
+      {
+        "name": "The Hindu BusinessLine｜All MPs should together do something which would bring smiles on the faces of ‘Naraz Fufa’: PM（2026年12月21日・英語）",
+        "url": "https://www.thehindubusinessline.com/economy/all-mps-should-together-do-something-which-would-bring-smiles-on-the-faces-of-naraz-fufa-pm/article71840150.ece"
+      },
+      {
+        "name": "The Economic Times｜‘World’s 50% economy open to India’: PM Modi touts trade pacts at BJP meet（2026年12月21日更新・英語）",
+        "url": "https://economictimes.indiatimes.com/news/india/worlds-50-economy-open-to-india-pm-modi-touts-trade-pacts-worth-rs-15-lakh-crore-at-bjp-meet/articleshow/136898534.cms"
+      }
+    ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-22",
+    "confirmedOn": "2026-12-22",
+    "read": "3分",
+    "slug": "uae-fourth-antarctic-expedition-2026-12-22",
+    "category": "環境・科学",
+    "title": "UAE、第4回南極科学調査隊を派遣。45日間、ブルガリア基地で気候観測",
+    "description": "12月22日昼のリールから。UAEがエミレーツ極地プログラムで派遣した4人・45日間の南極調査について、隊員構成、過去2シーズンの設備、観測の狙いを整理します。",
+    "sourceDate": "Gulf Today（WAM）・Dubai Eye 103.8（WAM）：2026年12月21日",
+    "reel": {
+      "id": "DhPJQLHhFqr",
+      "title": "UAEが第4回科学調査隊を南極に派遣",
+      "date": "2026-12-22",
+      "slot": "昼",
+      "contentId": "cc2ff2f9-89e4-494f-a535-33199ffeb698"
+    },
+    "correction": "補足：調査隊は12月22日に出発したのではなく、12月20日に出発し、2027年2月2日に帰還する予定です。「第4回」はUAEの南極調査全体の回数で、ブルガリア南極研究所との協力では3回目、南極調査としては3シーズン連続になります。確認日：2026年12月22日。",
+    "points": [
+      "UAEのエミレーツ極地プログラムは第4回南極科学調査隊を派遣し、45日間の日程で12月20日に出発、2027年2月2日に帰還する予定だ。",
+      "隊員は気象庁（国家気象センター）2人、アブダビ環境庁1人、国防省海軍1人の計4人で、ブルガリア南極研究所との協力は3回目になる。",
+      "過去2シーズンで気象・地震観測所とUAE初の南極実験室を設置しており、今回は気候変動や海面変化の長期観測を続ける。"
+    ],
+    "sections": [
+      [
+        "何が発表された？",
+        "アラブ首長国連邦（UAE）のエミレーツ極地プログラムは、第4回となる南極科学調査隊を派遣したと発表しました。国家気象センターが支援する45日間の調査で、12月20日に出発し、2027年2月2日に帰還する予定です。ブルガリア南極研究所との協力は3回目で、UAEの南極調査は3シーズン連続となります。動画の「今後も南極での研究が続く」は、この継続的な派遣体制を指しています。"
+      ],
+      [
+        "隊員と研究テーマ",
+        "隊員は4人で、国家気象センターのアハメド・アルカービ氏とバドル・アルアメリ氏、アブダビ環境庁のモハメド・アルムサラミ氏、国防省海軍のモハメド・アルダーヘリ氏です。研究は気候変動とその影響を中心に、大気科学、環境変化、海洋科学、極地地球物理学など複数分野にわたります。あわせて、極地での航海や遠征運用の技術・物流の人材育成も狙いとされています。"
+      ],
+      [
+        "これまでの積み重ね",
+        "ブルガリアとの協力の初回となった2024-2025シーズンには、UAE初の南極気象・地震観測所を設置しました。2025-2026シーズンにはハリーファ大学とアブダビ工科大学も参加し、リビングストン島のブルガリア南極基地「聖クリメント・オフリドスキ」にUAE初の南極実験室を開設、2基目の気象観測所と初の潮位観測所を加え、既存設備も更新しました。今回はその観測網を運用しながらデータを蓄積する段階です。"
+      ],
+      [
+        "なぜ続けるのか",
+        "国家気象センター会長で世界気象機関（WMO）総裁のアブドゥッラ・アルマンドゥース氏は、気候、海面変化、地球物理学の研究には長期観測が必要で、南極での継続的な存在が欠かせないと述べました。得られたデータは気候予測の精度向上や早期警戒に役立てるとされています。今後は、今回の観測成果の公表と、来シーズン以降の派遣・設備拡充が続くかが確認点です。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月22日。派遣の内容はUAE国営通信WAMの発表を伝えたGulf TodayとDubai Eye 103.8の2026年12月21日付報道によります。帰還予定日や研究成果は天候や現地条件で変わる可能性があります。",
+    "sources": [
+      {
+        "name": "Gulf Today（WAM）｜UAE launches fourth scientific expedition to Antarctica under Emirates Polar Programme（2026年12月21日・英語）",
+        "url": "https://www.gulftoday.ae/news/2026/12/21/uae-launches-fourth-scientific-expedition-to-antarctica-under-emirates-polar-programme"
+      },
+      {
+        "name": "Dubai Eye 103.8（WAM）｜UAE launches fourth scientific expedition to Antarctica（2026年12月21日・英語）",
+        "url": "https://www.dubaieye1038.com/news/local/uae-launches-fourth-scientific-expedition-to-antarctica/"
+      }
+    ]
   }
 ];
