@@ -4666,5 +4666,121 @@ export const reelArticles = [
         "url": "https://www.fijitimes.com.fj/double-poll-date-confirmed/"
       }
     ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-23",
+    "confirmedOn": "2026-12-23",
+    "read": "3分",
+    "slug": "china-us-visa-restrictions-latin-america-2026-12-23",
+    "category": "国際情勢",
+    "title": "中国、米国のビザ制限9人に「根拠なし」と反発。対象は中南米・カリブ4カ国の9人",
+    "description": "12月23日朝のリールから。米国が中国共産党のために活動したとして中南米・カリブ4カ国の9人に科したビザ制限と、中国外務省の反論、対象者の否定を整理します。",
+    "sourceDate": "WION・Moneycontrol（AFP）：2026年12月22日",
+    "reel": {
+      "id": "DhRE2piKhsV",
+      "title": "中国、米国によるビザ制限に反発",
+      "date": "2026-12-23",
+      "slot": "朝",
+      "contentId": "47e772d5-c64c-4fdd-9299-b4e8fe315844"
+    },
+    "correction": "補足：動画の「外交的対応を強化する方針」は、中国外務省が12月22日の定例会見で米国の主張を「根拠なし」と退け、内政干渉と中南米協力の妨害をやめるよう求めたことを指します。新たな対抗措置の発表は報じられていません。米国が証拠を公表したという報道もありません。確認日：2026年12月23日。",
+    "points": [
+      "米国は12月21日、ベリーズ、ジャマイカ、パナマ、トリニダード・トバゴの9人が中国共産党のために活動し米国の安全保障を脅かしたとして、ビザを取り消した。",
+      "中国外務省の郭嘉昆報道官は12月22日、主張は根拠がなく、国家安全保障を口実にした中南米・カリブ諸国との正常な協力への干渉だと反発した。",
+      "対象者の一部は疑惑を否定しており、米国が裏付けの証拠を公表したとは報じられていない。"
+    ],
+    "sections": [
+      [
+        "何が起きた？",
+        "米国は12月21日、カリブ海・ラテンアメリカ地域の政治家や実業家9人のビザを取り消したと発表しました。ルビオ国務長官は、対象者が中国共産党のために活動し、西半球における米国の安全保障上の利益を損なったと主張し、ベリーズ、ジャマイカ、パナマ、トリニダード・トバゴは米国の確固たるパートナーだと述べました。対象にはパナマの元エネルギー長官フアン・マヌエル・ウリオラ・タム氏や、トリニダード・トバゴの元国家安全保障相フィッツジェラルド・ヒンズ氏らが含まれると報じられています。"
+      ],
+      [
+        "中国の反論",
+        "中国外務省の郭嘉昆報道官は12月22日の定例会見で、米国が国家安全保障を口実に中国と中国共産党へ根拠のない非難を向け、ラテンアメリカ・カリブ諸国との正常な協力を妨害していると批判しました。「ビザを武器化し、脅しに頼っても、中国とラテンアメリカの友好協力の大勢は止められない」とし、イデオロギー的偏見を捨て、内政干渉と協力の妨害をやめるよう米国に求めました。動画の「主権を擁護」は、この発言の要約です。"
+      ],
+      [
+        "対象者の反応と未確認点",
+        "ヒンズ氏は12月21日の記者会見で疑惑を「中傷」だと否定し、中国政府から賄賂を受け取った証拠を示すよう米国に求めたと報じられています。ジャマイカの不動産業界の実業家チーピン・チェン氏は、中国共産党の主要な工作員だと米国に名指しされました。ただし現時点で、米国が主張を裏付ける証拠を公表したという報道はありません。9人それぞれの具体的な行為も、公表情報だけでは確認できません。"
+      ],
+      [
+        "今後の確認点",
+        "今後は、米国が証拠や追加の対象者を公表するか、対象国政府がどう反応するか、中国が言葉以外の対抗措置を取るかが焦点です。西半球での米中の影響力争いが、貿易やインフラ協力の現場にどう波及するかも見ていく必要があります。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月23日。内容はWION、Moneycontrol（AFP）の2026年12月22日付報道によります。米国の主張と中国の反論は双方の説明であり、対象者個人の行為の真偽は公表情報では確認できません。",
+    "sources": [
+      {
+        "name": "WION｜China rebuffs US claims of having Caribbean, Latin American agents, criticises visa restrictions（2026年12月22日・英語）",
+        "url": "https://www.wionews.com/world/china-rebuffs-us-claims-of-having-caribbean-latin-american-agents-criticises-visa-restrictions-1797940146344"
+      },
+      {
+        "name": "Moneycontrol（AFP）｜China hits back at US over visa sanctions on 9 Latin American, Caribbean figures; calls allegations 'groundless'（2026年12月22日・英語）",
+        "url": "https://www.moneycontrol.com/world/china-hits-back-at-us-over-visa-sanctions-on-9-latin-american-caribbean-figures-calls-allegations-groundless-article-14109312.html"
+      },
+      {
+        "name": "Arab News｜China says US accusations of agents in Caribbean, Latin America 'groundless'（2026年12月22日・英語）",
+        "url": "https://www.arabnews.com/world/china-says-us-accusations-of-agents-in-caribbean-latin-america-groundless-3017370"
+      }
+    ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-23",
+    "confirmedOn": "2026-12-23",
+    "read": "3分",
+    "slug": "nvidia-chips-iranian-drones-us-forces-2026-12-23",
+    "category": "国際情勢",
+    "title": "イラン製ドローンからNVIDIAチップ。1995年からの禁輸をすり抜け、東南アジア経由か",
+    "description": "12月23日昼のリールから。米軍を攻撃したイラン製ドローンにNVIDIAのJetsonチップが入っていたとするNYT報道と、流出経路、米議会の輸出管理強化を整理します。",
+    "sourceDate": "The New York Times報道を伝えたMoneycontrol・The Straits Times・New York Post：2026年12月22〜23日",
+    "reel": {
+      "id": "DhRuEFchwE3",
+      "title": "NVIDIAチップがイランドローンに搭載され米軍攻撃",
+      "date": "2026-12-23",
+      "slot": "昼",
+      "contentId": "50eb9d71-de70-47f9-8a2c-b88fcac8267d"
+    },
+    "correction": "補足：これは米情報機関の公式発表ではなく、匿名の米国防当局者らの話としてニューヨーク・タイムズが12月22日に報じた内容です。チップが見つかったのは回収できた一部のドローンで、どの基地が狙われ、死傷者が出たかは報じられていません。確認日：2026年12月23日。",
+    "points": [
+      "米情報機関が中東で回収したイラン製ドローンを調べたところ、NVIDIAのJetson OrinとJetson Thorが入っていたと、NYTが匿名の当局者の話として報じた。",
+      "チップは2026年にマレーシアなど東南アジアと中国を経由する仲介ネットワークでイランへ運ばれたとされ、米国は1995年からイランへのチップ販売を禁じている。",
+      "米下院は12月21日、半導体の輸出管理を強化する法案を331対0で可決した。NVIDIAは敵対的な軍事利用に反対するとコメントした。"
+    ],
+    "sections": [
+      [
+        "何が報じられた？",
+        "ニューヨーク・タイムズは12月22日、米情報機関が中東で迎撃・回収したイラン製ドローンを調べたところ、内部にNVIDIAのチップが入っていたと報じました。見つかったのは、ロボットや自律機械を動かすための小型AIコンピューター「Jetson Orin」（2022年発売）と「Jetson Thor」（2025年発売）です。爆発せず一部が残ったドローンを8月に回収して調べたことで判明したとされ、ドローンの一部はロシアのAI誘導型固定翼ドローン「モルニヤ」をモデルにしていたと当局者は述べています。"
+      ],
+      [
+        "どうやってイランへ届いたのか",
+        "米国は1995年からイランへのチップ販売を禁じていますが、米国防当局者と同盟国は、チップが2026年に東南アジアと中国を通る仲介業者のネットワークでイランへ運ばれたと追跡しています。主な経路の1つとしてマレーシアが挙げられ、周辺の東南アジア諸国を経由した出荷もあったと報じられています。AMD製チップも同様の経路でロシアや中国へ渡ったとされ、NVIDIAチップはウクライナ軍が捕獲したロシア製ドローンからも2026年に見つかっています。"
+      ],
+      [
+        "なぜ問題になるのか",
+        "JetsonのようなAIチップは、ドローンが映像をその場で処理し、操縦者の指示なしに人や目標を識別して狙う自律性を高めます。元イスラエル軍情報将校の専門家はNYTに対し、こうしたチップを載せたドローンは操縦者の承認なしに個人を特定して攻撃したり、小型ドローンの群れで防空を突破したりできると警告しました。NVIDIAの広報担当ジョン・リッツォ氏は「敵対的な軍による当社製品の使用に反対し、流用と悪用を防ぐ取り組みを支持する」とコメントしています。"
+      ],
+      [
+        "米議会の動きと今後",
+        "米下院は12月21日、半導体の輸出管理を強化する法案を331対0で可決しました。海外へ出荷された先端チップが転用されていないことを示す仕組みを求め、輸出違反の民事罰金の上限引き上げも含まれると報じられています。今後は法案の成立と運用、仲介ネットワークへの制裁や摘発、流出経路の実態解明が焦点です。なお、どの米軍基地が狙われ、このドローンで死傷者が出たかはNYT報道では明らかにされていません。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月23日。内容はニューヨーク・タイムズの2026年12月22日付報道を伝えたMoneycontrol、The Straits Times、New York Postの記事によります。当局者は匿名で、米政府の公式発表ではありません。流出経路や被害の詳細は今後の公表で変わる可能性があります。",
+    "sources": [
+      {
+        "name": "Moneycontrol｜Nvidia chips found in Iranian drones used to attack US forces: Report（2026年12月23日・英語）",
+        "url": "https://www.moneycontrol.com/world/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces-report-article-14109744.html"
+      },
+      {
+        "name": "The Straits Times（NYT）｜US chips powered Iranian drones that attacked American forces（2026年12月23日・英語）",
+        "url": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces"
+      },
+      {
+        "name": "New York Post｜Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report（2026年12月22日・英語）",
+        "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/"
+      }
+    ]
   }
 ];
