@@ -4782,5 +4782,67 @@ export const reelArticles = [
         "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/"
       }
     ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-23",
+    "confirmedOn": "2026-12-23",
+    "read": "3分",
+    "slug": "dp-world-cochin-2026-throughput-record-2026-12-23",
+    "category": "経済",
+    "title": "DP Worldコチン、2026年1〜11月で80.9万TEU。前年通年を上回り13.5％増",
+    "description": "12月23日夕方のリールから。インド・コチンのDP Worldコンテナターミナルが2026年1〜11月で前年通年の取扱量を超えた発表と、月間記録、能力増強を整理します。",
+    "sourceDate": "The Hindu BusinessLine・The Economic Times・Maritime Gateway：2026年12月22日",
+    "reel": {
+      "id": "DhSCpxjBo9n",
+      "title": "DP Worldコチンが2025年通年貨物量を上回る",
+      "date": "2026-12-23",
+      "slot": "夕方",
+      "contentId": "01874d31-e08f-49af-8754-d9d2b6872dfd"
+    },
+    "correction": "補足：13.5％増は2026年通年ではなく、2026年1〜11月の取扱量809,245TEUが前年同期比13.5％増という数字です。この11カ月分だけで2025年通年の取扱量をすでに上回りました。動画の「2025年の目標を上回る」は「2025年通年の実績を上回る」の意味です。確認日：2026年12月23日。",
+    "points": [
+      "DP Worldコチンの国際コンテナ積替ターミナル（ICTT）は2026年1〜11月に809,245TEUを扱い、前年同期比13.5％増で、2025年通年の取扱量をすでに上回った。",
+      "2026年8月には月間97,952TEUと過去最高を記録し、単一船でもMSC Naomiの8,587TEUが同ターミナル史上最多だった。",
+      "新しい岸壁クレーンや電動ヤードクレーン、ヤード拡張で、年間取扱能力は約120万TEUまで増えたと会社は説明している。"
+    ],
+    "sections": [
+      [
+        "何が発表された？",
+        "港湾運営大手DP Worldは12月22日、インド南部ケーララ州コチン（コチ）のヴァラールパダムにある国際コンテナ積替ターミナル（ICTT）が、2026年1〜11月に809,245TEU（20フィートコンテナ換算）を扱ったと発表しました。前年同期比13.5％増で、11カ月分だけで2025年通年の取扱量を超えています。4〜11月の伸びは前年同期比20％でした。動画の「2025年通年貨物量を上回る」はこの発表を指します。"
+      ],
+      [
+        "記録づくしの2026年",
+        "2026年8月には月間97,952TEUを記録し、同ターミナルの月間取扱量として過去最高となりました。同じ8月にはコンテナ船MSC Naomi1隻で8,587TEUを扱い、単一船の取扱量としても史上最多だったとされています。DP Worldのインド担当責任者ヘマント・クマール・ルイア氏は、暦年が終わる前に前年通年を超えたのは大きな節目だとし、顧客である船会社や荷主の信頼の表れだと述べました。"
+      ],
+      [
+        "能力増強の中身",
+        "伸びの背景として会社が挙げるのは設備投資です。新しい岸壁クレーン（STSクレーン）の導入、ヤードクレーンの電動化、ヤードの拡張により、ターミナルの年間取扱能力は約120万TEUまで増えました。電力インフラも3MVAから5MVAへ増強され、ヤードクレーンはすべて電動化されたと報じられています。ICTTはインドの輸出入と、他港へ積み替えるトランシップ貨物の拠点として位置づけられています。"
+      ],
+      [
+        "今後の確認点",
+        "今後は、12月分を含めた2026年通年の確定値、約120万TEUの能力に対する稼働率、インドの貿易量全体の伸びが続くかが焦点です。数字はいずれもDP Worldの発表に基づくもので、港湾当局の確定統計での裏付けも待たれます。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月23日。取扱量と伸び率はDP Worldの発表を伝えたThe Hindu BusinessLine、The Economic Times、Maritime Gatewayの2026年12月22日付報道によります。2026年通年の確定値は12月分を含めて今後公表される見込みです。",
+    "sources": [
+      {
+        "name": "The Hindu BusinessLine｜DP World Cochin ICTT surpasses 2025 throughput in first 11 months of 2026（2026年12月22日・英語）",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/dp-world-cochin-ictt-surpasses-2025-throughput-in-first-11-months-of-2026/article71844239.ece"
+      },
+      {
+        "name": "The Economic Times｜DP World's Cochin terminal surpasses 2025 cargo volumes in first 11 months of 2026（2026年12月22日・英語）",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/dp-worlds-cochin-terminal-surpasses-2025-cargo-volumes-in-first-11-months-of-2026/articleshow/136944143.cms"
+      },
+      {
+        "name": "Maritime Gateway｜DP World Cochin Exceeds 2025 Full-Year Throughput with 13.5% Growth in 2026（2026年12月22日・英語）",
+        "url": "https://www.maritimegateway.com/dp-world-cochin-exceeds-2025-full-year-throughput-with-13-5-growth-in-2026/"
+      },
+      {
+        "name": "India Shipping News｜DP World Cochin surpasses 2025 Full-Year Throughput before the Year End（2026年12月23日・英語）",
+        "url": "https://indiashippingnews.com/ports/dp-world-cochin-surpasses-2025-full-year-throughput-before-the-year-end/"
+      }
+    ]
   }
 ];
