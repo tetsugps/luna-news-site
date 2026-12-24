@@ -4844,5 +4844,121 @@ export const reelArticles = [
         "url": "https://indiashippingnews.com/ports/dp-world-cochin-surpasses-2025-full-year-throughput-before-the-year-end/"
       }
     ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-24",
+    "confirmedOn": "2026-12-24",
+    "read": "3分",
+    "slug": "european-mistletoe-largest-assembled-genome-2026-12-24",
+    "category": "環境・科学",
+    "title": "ヨーロッパヤドリギ、約942億文字のゲノムでギネス記録。人の30倍超、細胞内にDNA約60メートル",
+    "description": "12月24日朝のリールから。ヨーロッパヤドリギが「染色体規模で解読・組み立てられた最大のゲノム」でギネス世界記録に認定された経緯と、最大のゲノムそのものとの違いを整理します。",
+    "sourceDate": "Wellcome Sanger Institute・Guinness World Records：2026年12月23日",
+    "reel": {
+      "id": "DhTppNRBhJq",
+      "title": "ヨーロッパミスルトが最大ゲノム記録を樹立",
+      "date": "2026-12-24",
+      "slot": "朝",
+      "contentId": "37158d00-3406-44bf-a05a-d07c8390a3ab"
+    },
+    "correction": "補足：動画の「最大ゲノム記録」は、生物全体で知られる最大のゲノムという意味ではありません。記録の対象は「これまでに解読され、染色体規模で組み立てられた最大のゲノム」です。測定されただけなら、南太平洋のシダの一種（Tmesipteris oblanceolata）の約1,604億塩基対が上回ります。確認日：2026年12月24日。",
+    "points": [
+      "ヨーロッパヤドリギ（Viscum album）のゲノムは約942億塩基対で、染色体規模で解読・組み立てられたゲノムとしては史上最大としてギネス世界記録に認定された。",
+      "DNA量は人の30倍超で、1つの細胞の中に伸ばすと約60メートル分のDNAが入っている。これまでの記録は南米肺魚の約910億文字だった。",
+      "遺伝子の数は人の約1.5倍にとどまり、残りの膨大なDNAが何をしているのか、進化や環境変化への耐性にどう関わるかが次の研究課題になる。"
+    ],
+    "sections": [
+      [
+        "何が記録になった？",
+        "クリスマスの飾りで知られるヨーロッパヤドリギ（学名Viscum album）が、ギネス世界記録の「染色体規模で解読・組み立てられた最大のゲノム」に認定されました。大きさは約942億塩基対、DNAの文字に換算して約942億文字です。英国のウェルカム・サンガー研究所とエディンバラ大学が中心となり、キュー王立植物園などと進めた「Darwin Tree of Life」プロジェクトの成果で、ゲノム自体は2025年に論文として公表され、今回あらためて記録として認定されました。これまでの記録保持者は南米肺魚の約910億文字でした。"
+      ],
+      [
+        "どれくらい大きいのか",
+        "ヤドリギのDNA量は人の30倍を超えます。直径0.5ミリ未満の細胞1つに、伸ばせば約60メートルになるDNAが収まっています。ただし、タンパク質を作る指示を出す遺伝子の数は人の約1.5倍しかなく、遺伝子部分は全体の約0.03％にすぎません。つまり「本棚が30倍大きいのに、読める本は1.5倍しかない」状態で、残りの膨大な領域の役割はまだよく分かっていません。"
+      ],
+      [
+        "なぜ組み立てが難しかったのか",
+        "ゲノムの解読は、DNAを細かく切って読み取り、断片をつなぎ直す作業です。ヤドリギのゲノムは大半が繰り返し配列で占められているため、断片がどこにつながるか判別しにくく、通常の解析ソフトでは処理しきれなかったと研究チームは説明しています。DNA抽出14回、16サンプル、110個以上の細胞の解読を重ね、解析工程のほぼすべてに手を入れて、染色体の端から端までつながった形に組み上げました。"
+      ],
+      [
+        "今後の注目点",
+        "研究の狙いは記録そのものより、なぜ植物のゲノムがここまで巨大化するのかを解くことです。ゲノムが大きい植物は成長が遅く、光合成の効率や栄養の要求量、気温上昇への弱さと関係するという先行研究もあり、気候変動への適応を考える手がかりになると期待されています。なお、測定されたゲノムの大きさ自体では、南太平洋のシダの一種が約1,604億塩基対でヤドリギを上回ります。こちらはまだ染色体規模の組み立てには至っていないため、今回の記録とは別枠です。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月24日。内容はウェルカム・サンガー研究所とギネス世界記録の2026年12月23日付発表によります。ゲノムの大きさや遺伝子数の比較は研究チームの公表値です。",
+    "sources": [
+      {
+        "name": "Wellcome Sanger Institute｜Mistletoe genome claims Guinness World Records title（2026年12月23日・英語）",
+        "url": "https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/"
+      },
+      {
+        "name": "Guinness World Records｜British scientists unwrap mistletoe's hidden secret（2026年12月23日・英語）",
+        "url": "https://www.guinnessworldrecords.com/news/2026/12/british-scientists-unwrap-mistletoes-hidden-secret-a-record-written-in-its-very-dna.html"
+      },
+      {
+        "name": "University of Exeter｜Mistletoe genome claims Guinness World Records title（2026年12月23日・英語）",
+        "url": "https://news.exeter.ac.uk/uncategorized/mistletoe-genome-claims-guinness-world-records-title/"
+      }
+    ]
+  },
+  {
+    "type": "リールの詳しい解説",
+    "motif": "world",
+    "published": "2026-12-24",
+    "confirmedOn": "2026-12-24",
+    "read": "3分",
+    "slug": "india-unsc-secretary-general-deadlock-pollard-2026-12-24",
+    "category": "国際情勢",
+    "title": "国連事務総長選び、安保理が決められず暫定トップへ。インド「非常に残念」と改革要求",
+    "description": "12月24日昼のリールから。後任を決められない安全保障理事会へのインドの批判と、2027年1月から2カ月間だけ国連を率いる暫定事務総長カトリーナ・ポラード氏の就任を整理します。",
+    "sourceDate": "The Hindu・ANI：2026年12月24日",
+    "reel": {
+      "id": "DhUS2MIwZXD",
+      "title": "インドが国連事務総長選出の対応に不満を表明",
+      "date": "2026-12-24",
+      "slot": "昼",
+      "contentId": "4d41133e-46d2-4f9a-a31e-c093d26c08e5"
+    },
+    "correction": "補足：動画の「カトリーナ・ポラードが一時的な事務総長に任命」は、正式な後任ではなく、2027年1月1日から2月28日までの暫定（Caretaker）事務総長です。安保理決議により、ポラード氏は正式な次期事務総長の候補にはならないと決まっています。確認日：2026年12月24日。",
+    "points": [
+      "グテーレス事務総長の任期が12月31日に終わるのに、安保理は約1年・11回の予備投票でも後任を推薦できなかった。",
+      "ガイアナ出身のカトリーナ・ポラード氏が12月23日に宣誓し、2027年1月1日〜2月28日の暫定事務総長に就く。国連初の女性トップになる。",
+      "インドの国連大使はポラード氏への全面支持を表明する一方、安保理の機能不全を「非常に残念」と批判し、総会の役割強化を含む改革を求めた。"
+    ],
+    "sections": [
+      [
+        "何が起きた？",
+        "アントニオ・グテーレス事務総長の2期目の任期は2026年12月31日に終わります。国連憲章97条では、事務総長は安全保障理事会の推薦を受けて総会が任命しますが、安保理は約1年にわたる選出過程と11回の予備投票を経ても後任を決められませんでした。そこで安保理は12月21日、暫定事務総長としてカトリーナ・ポラード氏を推薦する決議を採択し、総会での宣誓が12月23日に行われました。計画的な暫定トップへの移行は国連史上初めてで、暫定の指導者が置かれるのは1961年にハマーショルド事務総長が事故死して以来65年ぶりです。"
+      ],
+      [
+        "ポラード氏とは",
+        "ポラード氏はガイアナ出身で、1989年に国連開発計画（UNDP）に入り、予算・財務や平和維持活動の資金部門などを歴任してきました。直近では管理戦略・政策・コンプライアンス担当の事務次長を務めていました。暫定事務総長としての任期は2027年1月1日から2月28日までの59日間で、この間も安保理は正式な後任選びを続けます。決議では、ポラード氏自身は正式な次期事務総長の候補にはならないと定められました。グテーレス氏は「1月1日、史上初めて『マダム事務総長』と呼べる」と述べ、80年を超える国連の歴史で初の女性トップの誕生を強調しました。"
+      ],
+      [
+        "インドの批判",
+        "インドの国連常駐代表パルヴァタネニ・ハリシュ大使は宣誓式の後、ポラード氏への「全面支持」を表明したうえで、安保理が期限内に役割を果たせなかったことを「非常に残念」と批判しました。インドは、遅れの背景に常任理事国（米・英・仏・ロシア・中国）の結束の欠如と分裂があるとし、国連の信頼性が問われる時期に起きた事態だと指摘しています。そのうえで、安保理の実質的な改革と、事務総長選びにおける総会の役割強化を求め、同じ事態を繰り返さないための新たな提案も呼びかけました。"
+      ],
+      [
+        "今後の確認点",
+        "焦点は、2月28日の暫定期限までに安保理が正式な後任で合意できるかどうかです。予備投票ではコスタリカの元副大統領レベカ・グリンスパン氏が先行したと報じられますが、拒否権を持つ常任理事国全員の支持を得られていません。期限を過ぎれば暫定体制の延長か、さらなる空白かが問題になります。インドの求める安保理改革や総会の関与強化が、今回の異例の事態を機に具体化するかも見ていく必要があります。"
+      ]
+    ],
+    "caveat": "確認日：2026年12月24日。内容はThe Hindu、ANIなどの2026年12月24日付報道によります。予備投票の情勢は報道ベースで、安保理の非公式投票の詳細は公表されていません。",
+    "sources": [
+      {
+        "name": "The Hindu｜India voices support for Catherine Pollard; criticises UNSC's inability to name Guterres' successor in time（2026年12月24日・英語）",
+        "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece"
+      },
+      {
+        "name": "Firstpost｜'Very unfortunate': India hits out at UNSC over leadership vacuum, extends support to Catherine Pollard（2026年12月24日・英語）",
+        "url": "https://www.firstpost.com/india/very-unfortunate-india-hits-out-at-unsc-over-leadership-vacuum-extends-support-to-catherine-pollard-14068788.html"
+      },
+      {
+        "name": "Outlook India｜India Calls UN Security Council Deadlock On Guterres Successor 'Very Unfortunate', Pushes Reform（2026年12月24日・英語）",
+        "url": "https://www.outlookindia.com/national/india-calls-un-security-council-deadlock-on-guterres-successor-very-unfortunate-pushes-reform"
+      }
+    ]
   }
 ];
