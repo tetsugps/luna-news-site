@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
+import {site} from '../site-config.mjs';
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 let tagged=0;
 for(const f of walk('dist').filter(f=>f.endsWith('.html'))){
@@ -10,7 +11,7 @@ for(const f of walk('dist').filter(f=>f.endsWith('.html'))){
  assert.equal((html.match(/src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-8805410383938800"/g)||[]).length,ads?1:0,route);
  assert.equal(html.includes('src="/ads-privacy.js"'),ads,route);
  assert.ok(html.includes('name="google-adsense-account" content="ca-pub-8805410383938800"'));
- assert.ok(html.includes('href="https://news.t-i.jp'));
+ assert.ok(html.includes(`href="${site.origin}/`));
  if(ads)tagged++;
 }
 assert.equal(fs.readFileSync('dist/ads.txt','utf8'),'google.com, pub-8805410383938800, DIRECT, f08c47fec0942fa0\n');
