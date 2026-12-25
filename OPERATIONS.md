@@ -2,6 +2,12 @@
 
 ユーザー承認：2026-10-24。毎日のサイト監視、集客改善、新しい公開済みリールと対応記事のサイト反映を実施する。SNSへの新規投稿・再投稿とは別の処理。
 
+## 公開先の変更（2026-12-25。この文書のほかの記述より優先）
+
+- 新しい本番は https://luna-news-jp.pages.dev/（Cloudflare Pages、プロジェクト `luna-news-jp`）。正本はGitHubの `tetsugps/luna-news-site` の `main`。
+- `main` へのpushだけでは新しい本番は更新されない（GitHub Actionsが更新するのは旧複製の移転案内だけ）。pushのあと、`node build.mjs` と `node check.mjs` を通してから `npx wrangler pages deploy dist --project-name luna-news-jp --branch main` を実行し、対象URLを読み戻す。
+- 旧ドメイン https://news.t-i.jp/ の301転送は未設定。設定するまで旧サイトも表示される。残りの手順は `MIGRATION.md` の4以降。
+
 ## 対象と時間
 
 - 本番（正規URL）：https://news.t-i.jp/ （Sites標準URL：https://luna-news-jp.tetsugps.chatgpt.site/）
