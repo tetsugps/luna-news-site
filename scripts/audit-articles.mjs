@@ -1,8 +1,7 @@
 // 記事品質監査レポート（読み取り専用）: node scripts/audit-articles.mjs
 // タイトル/descriptionの重複・長さ、出典、カテゴリー、表記揺れを機械検出する。
 // 事実内容の正誤は判定しない。WARNは編集判断の材料で、合否判定は check.mjs 側。
-import { articles as guides } from '../content.mjs';
-import { reelArticles } from '../reel-articles.mjs';
+import { guideArticles as guides, reelArticles } from '../catalog.mjs';
 
 const articles = [...reelArticles, ...guides];
 const text = a => [a.title, a.description, ...a.points, ...a.sections.flat(), a.caveat, a.correction || ''].join('\n');

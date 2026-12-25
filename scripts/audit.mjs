@@ -2,8 +2,7 @@
 // ページ・画像の容量、記事の分布、鮮度を表示する。合否判定は check.mjs 側。
 import fs from 'node:fs';
 import path from 'node:path';
-import { articles as guides } from '../content.mjs';
-import { reelArticles } from '../reel-articles.mjs';
+import { guideArticles as guides, reelArticles } from '../catalog.mjs';
 
 const articles = [...reelArticles, ...guides];
 const root = path.resolve('dist');

@@ -10,6 +10,8 @@
 - Codexのこの会話に紐づくheartbeat `luna-news`：毎日08:15・13:15・16:15 Asia/Tokyo、有効。直近の公開ログでは動画投稿が07時台・13時台・16時台に完了しているため、各投稿の少し後にサイト反映を確認する。各回で新着リールを照合し、サイト全体・GA4/Search Consoleの集計確認と集客改善は16:15の回に1日1回行う。別の配信監視タスク `ai-2` と重複させず、SNS配信の変更や通知メール送信は行わない。
 - 実行にはこのPCとCodexの利用可能な実行環境・インターネット接続が必要。停止中の即時反映や常時監視は保証しない。
 
+ドメイン、運営者表記、連絡先は `site-config.json` で決まる。ドメインの移行は `MIGRATION.md` に従う。
+
 ## 1. サイト監視
 
 このディレクトリで `node scripts/monitor.mjs` を実行する。HTTP応答、対応記事・公式埋め込み用URL、表紙、RSS、robots、sitemap、計測ファイルを確認し、`.operations/health-latest.json` に保存する。HTTPチェックだけでは再生成功・GA受信・閲覧者数は証明できない。
@@ -28,7 +30,7 @@
 
 ## 3. 計測と改善
 
-GA4の計測IDとSearch Console確認タグは公開用設定 `analytics-config.json` に保存。Googleアカウントはサイト所有者の `imagawa77@gmail.com`、LUNA NEWS専用のアカウント/プロパティを使用する。無関係な `t-i.jp` などの数値を混ぜない。ブラウザーの通常の認証済み管理画面から集計のみ読み取り、隠れた認証情報・Cookie・内部APIを抜き出さない。
+GA4の計測IDとSearch Console確認タグは公開用設定 `analytics-config.json` に保存。サイト所有者のGoogleアカウントで、LUNA NEWS専用のアカウント/プロパティを使用する。無関係な `t-i.jp` などの数値を混ぜない。ブラウザーの通常の認証済み管理画面から集計のみ読み取り、隠れた認証情報・Cookie・内部APIを抜き出さない。
 
 - Analytics account `413303642`、property `560577022`（LUNA NEWS Web）、stream `16192340260`、measurement `G-MFK6VWWXER`。
 - 管理/ホーム：https://analytics.google.com/analytics/web/#/a413303642p560577022/reports/intelligenthome

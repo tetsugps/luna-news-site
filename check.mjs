@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import {articles as guides} from './content.mjs';
-import {reelArticles} from './reel-articles.mjs';
-const articles=[...reelArticles,...guides];
+import {articles,reelArticles,isFull,isFullCategory} from './catalog.mjs';
+import {site} from './site-config.mjs';
+const ORIGIN=site.origin;
 const root=path.resolve('dist');
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const files=walk(root),html=files.filter(f=>f.endsWith('.html'));
 let links=0;
-for(const f of html){const text=fs.readFileSync(f,'utf8');assert.match(text,/<html lang="ja">/);assert.equal((text.match(/<h1[ >]/g)||[]).length,1,f);assert.match(text,/<meta name="description" content="[^"]+">/);assert.match(text,/<link rel="canonical"/);assert.match(text,/<meta property="og:image" content="https:\/\/news\.t-i\.jp\//);assert.match(text,/<meta property="og:locale" content="ja_JP">/);assert.match(text,/<meta name="twitter:image" content="https:\/\/news\.t-i\.jp\//);assert.match(text,/<meta name="twitter:title" content="[^"]+">/);assert.ok(!/TODO|Lorem ipsum|undefined/.test(text),f);for(const m of text.matchAll(/(?:href|src)="([^"]+)"/g)){const raw=m[1];if(!raw.startsWith('/'))continue;const u=new URL(raw,'https://local.test');let dest=path.join(root,decodeURIComponent(u.pathname));if(fs.existsSync(dest)&&fs.statSync(dest).isDirectory())dest=path.join(dest,'index.html');assert.ok(fs.existsSync(dest),`Broken link in ${f}: ${raw}`);if(u.hash){const target=fs.readFileSync(dest,'utf8');assert.ok(target.includes(`id="${u.hash.slice(1)}"`),`Missing anchor ${raw}`);}links++;}for(const m of text.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)){const schema=JSON.parse(m[1]);const graph=schema['@graph']||[schema];for(const node of graph){if(node['@type']==='NewsArticle'||node['@type']==='Article'){assert.ok(node.author.url);assert.ok(node.image);assert.equal(node.inLanguage,'ja');assert.ok(node.dateModified>=node.datePublished);}if(node['@type']==='BreadcrumbList')assert.ok(node.itemListElement.length>=2);}}}
+for(const f of html){const text=fs.readFileSync(f,'utf8');assert.match(text,/<html lang="ja">/);assert.equal((text.match(/<h1[ >]/g)||[]).length,1,f);assert.match(text,/<meta name="description" content="[^"]+">/);assert.match(text,/<link rel="canonical"/);assert.ok(text.includes(`<meta property="og:image" content="${ORIGIN}/`),f);assert.match(text,/<meta property="og:locale" content="ja_JP">/);assert.ok(text.includes(`<meta name="twitter:image" content="${ORIGIN}/`),f);assert.match(text,/<meta name="twitter:title" content="[^"]+">/);assert.ok(!/TODO|Lorem ipsum|undefined/.test(text),f);for(const m of text.matchAll(/(?:href|src)="([^"]+)"/g)){const raw=m[1];if(!raw.startsWith('/'))continue;const u=new URL(raw,'https://local.test');let dest=path.join(root,decodeURIComponent(u.pathname));if(fs.existsSync(dest)&&fs.statSync(dest).isDirectory())dest=path.join(dest,'index.html');assert.ok(fs.existsSync(dest),`Broken link in ${f}: ${raw}`);if(u.hash){const target=fs.readFileSync(dest,'utf8');assert.ok(target.includes(`id="${u.hash.slice(1)}"`),`Missing anchor ${raw}`);}links++;}for(const m of text.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)){const schema=JSON.parse(m[1]);const graph=schema['@graph']||[schema];for(const node of graph){if(node['@type']==='NewsArticle'||node['@type']==='Article'){assert.ok(node.author.url);assert.ok(node.image);assert.equal(node.inLanguage,'ja');assert.ok(node.dateModified>=node.datePublished);}if(node['@type']==='BreadcrumbList')assert.ok(node.itemListElement.length>=2);}}}
 for(const a of articles){assert.ok(a.sections.length>=4);assert.ok(a.sources.length>0);assert.ok(a.points.length>=3);assert.ok(a.published<=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Tokyo'}));}
 const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
 assert.ok(home.indexOf('id="from-video"')<home.indexOf('id="latest"'));
@@ -25,7 +25,7 @@ const byDate=[...articles].sort((x,y)=>y.published.localeCompare(x.published)||y
 assert.ok(home.includes('<title>LUNA NEWS｜'));assert.ok(home.includes('"@type":"WebSite"'));
 const notFound=fs.readFileSync(path.join(root,'404.html'),'utf8');assert.ok(notFound.includes('<meta name="robots" content="noindex">'));
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-for(const a of articles)assert.ok(sitemap.includes(`<loc>https://news.t-i.jp/articles/${a.slug}/</loc><lastmod>${a.confirmedOn||a.published}</lastmod>`),`sitemap lastmod ${a.slug}`);
+for(const a of articles)assert.equal(isFull(a),sitemap.includes(`<loc>${ORIGIN}/articles/${a.slug}/</loc><lastmod>${a.confirmedOn||a.published}</lastmod>`),`sitemap lastmod ${a.slug}`);
 const feed=fs.readFileSync(path.join(root,'feed.xml'),'utf8');
 const feedDates=[...feed.matchAll(/<pubDate>([^<]+)<\/pubDate>/g)].map(m=>Date.parse(m[1]));
 assert.equal(feedDates.length,articles.length);assert.ok(feedDates.every((d,i)=>i===0||feedDates[i-1]>=d),'feed must be newest-first');
@@ -33,7 +33,7 @@ assert.ok(feed.includes('rel="self"'));assert.ok(feed.includes(`/articles/${byDa
 for(const a of articles){const html=fs.readFileSync(path.join(root,'articles',a.slug,'index.html'),'utf8');
  assert.ok(html.includes('property="og:type" content="article"'),a.slug);
  assert.ok(html.includes(`property="article:section" content="${a.category}"`),a.slug);
- if(a.reel)assert.ok(html.includes(`property="og:image" content="https://news.t-i.jp/assets/reels/${a.reel.id}.jpg"`),a.slug);
+ if(a.reel)assert.ok(html.includes(`property="og:image" content="${ORIGIN}/assets/reels/${a.reel.id}.jpg"`),a.slug);
  const rel=html.split('class="related"')[1]||'';const relLinks=[...rel.matchAll(/href="\/articles\/([^"/]+)\/"/g)].map(m=>m[1]);
  const relSlugs=[...new Set(relLinks)];assert.equal(relSlugs.length,3,`related count ${a.slug}`);assert.ok(!relSlugs.includes(a.slug));
  const sameCat=articles.filter(b=>b!==a&&b.category===a.category);
@@ -41,7 +41,6 @@ for(const a of articles){const html=fs.readFileSync(path.join(root,'articles',a.
  assert.ok(html.includes('class="article-nav"'),`article-nav ${a.slug}`);
  assert.ok(html.includes('aria-label="パンくずリスト"'),a.slug);}
 /* --- 2026-12-20 第2ラウンド: 検証強化 --- */
-const ORIGIN='https://news.t-i.jp';
 const canonicals=new Map(),titles=new Map(),descriptions=new Map();
 for(const f of html){
  const text=fs.readFileSync(f,'utf8');
@@ -78,7 +77,8 @@ for(const a of reelArticles){
 }
 const sitemapUrls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 assert.equal(new Set(sitemapUrls).size,sitemapUrls.length,'sitemap URL 重複');
-assert.equal(sitemapUrls.length,html.length-1,'sitemap 件数がページ数（404除く）と一致しない');
+const indexable=html.filter(f=>!fs.readFileSync(f,'utf8').includes('<meta name="robots" content="noindex">'));
+assert.equal(sitemapUrls.length,indexable.length,'sitemap 件数が検索対象のページ数と一致しない');
 for(const u of sitemapUrls)assert.ok(canonicals.has(u)||u===ORIGIN+'/',`sitemap URL に対応ページがない: ${u}`);
 
 assert.equal((feed.match(/<item>/g)||[]).length,articles.length,'RSS item 数が記事数と一致しない');
@@ -95,7 +95,7 @@ for(const c of cats){
  assert.ok(text.includes('"@type":"CollectionPage"'),c);
  for(const a of articles.filter(x=>x.category===c))
   assert.ok(text.includes(`href="/articles/${a.slug}/"`),`カテゴリー一覧に記事がない: ${c} ${a.slug}`);
- assert.ok(sitemap.includes(`<loc>${ORIGIN}/category/${categorySlugs[c]}/</loc>`),`sitemapにカテゴリーがない: ${c}`);
+ assert.equal(isFullCategory(c),sitemap.includes(`<loc>${ORIGIN}/category/${categorySlugs[c]}/</loc>`),`sitemapにカテゴリーがない: ${c}`);
 }
 for(const a of articles){
  const text=fs.readFileSync(path.join(root,'articles',a.slug,'index.html'),'utf8');
@@ -117,4 +117,15 @@ const nfDesc=notFound.match(/<meta name="description" content="([^"]+)">/)?.[1];
 assert.ok(nfDesc&&nfDesc.length>=40,`404 descriptionが短い (${nfDesc?.length})`);
 assert.ok(home.includes('class="category-links"'),'ホームにカテゴリー一覧リンクがない');
 
+/* --- ドメイン移行・運営者表記（site-config.json） --- */
+{
+ const pub=files.filter(f=>/\.(html|xml|txt|json|js|css|svg)$/.test(f)).map(f=>[f,fs.readFileSync(f,'utf8')]);
+ for(const [f,text] of pub){
+  if(!site.operator)assert.ok(!/運営：|株式会社/.test(f.endsWith('.html')&&/(about|contact|privacy|editorial)/.test(f)?text:''),`運営者の表記が残っている: ${f}`);
+  if(!site.contactEmail)assert.ok(!text.includes('mailto:'),`連絡先メールが残っている: ${f}`);
+  if(site.origin!==site.previousOrigin)assert.ok(!text.includes(new URL(site.previousOrigin).host),`旧ドメインが残っている: ${f}`);
+ }
+ const oldPaths=fs.readFileSync('migration/live-paths.txt','utf8').split(/\r?\n/).filter(Boolean);
+ for(const p of oldPaths)assert.ok(fs.existsSync(path.join(root,p,'index.html')),`公開中のURLの移行先がない: ${p}`);
+}
 console.log(`PASS: ${html.length} HTML pages, ${links} internal links/assets, ${articles.length} sourced articles, metadata, structured data, canonical/title/description uniqueness, image attributes, sitemap and RSS consistency.`);
