@@ -1,8 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {site} from '../site-config.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const origin='https://news.t-i.jp';
+const origin=site.origin;
 const expected=JSON.parse(fs.readFileSync(path.join(root,'dist/reels-manifest.json'),'utf8'));
 const config=JSON.parse(fs.readFileSync(path.join(root,'analytics-config.json'),'utf8'));
 const checks=[];

@@ -2,6 +2,12 @@
 
 ユーザー承認：2026-10-24。毎日のサイト監視、集客改善、新しい公開済みリールと対応記事のサイト反映を実施する。SNSへの新規投稿・再投稿とは別の処理。
 
+## 公開先の変更（2026-12-25。この文書のほかの記述より優先）
+
+- 新しい本番は https://luna-news-jp.pages.dev/（Cloudflare Pages、プロジェクト `luna-news-jp`）。正本はGitHubの `tetsugps/luna-news-site` の `main`。
+- `main` へのpushだけでは新しい本番は更新されない（GitHub Actionsが更新するのは旧複製の移転案内だけ）。pushのあと、`node build.mjs` と `node check.mjs` を通してから `npx wrangler pages deploy dist --project-name luna-news-jp --branch main` を実行し、対象URLを読み戻す。
+- 旧ドメイン https://news.t-i.jp/ の301転送は未設定。設定するまで旧サイトも表示される。残りの手順は `MIGRATION.md` の4以降。
+
 ## 対象と時間
 
 - 本番（正規URL）：https://news.t-i.jp/ （Sites標準URL：https://luna-news-jp.tetsugps.chatgpt.site/）
@@ -9,6 +15,8 @@
 - このフォルダーは親動画リポジトリから独立したGitリポジトリ。既存Sitesのソース同期手順を使う。
 - Codexのこの会話に紐づくheartbeat `luna-news`：毎日08:15・13:15・16:15 Asia/Tokyo、有効。直近の公開ログでは動画投稿が07時台・13時台・16時台に完了しているため、各投稿の少し後にサイト反映を確認する。各回で新着リールを照合し、サイト全体・GA4/Search Consoleの集計確認と集客改善は16:15の回に1日1回行う。別の配信監視タスク `ai-2` と重複させず、SNS配信の変更や通知メール送信は行わない。
 - 実行にはこのPCとCodexの利用可能な実行環境・インターネット接続が必要。停止中の即時反映や常時監視は保証しない。
+
+ドメイン、運営者表記、連絡先は `site-config.json` で決まる。ドメインの移行は `MIGRATION.md` に従う。
 
 ## 1. サイト監視
 
@@ -28,7 +36,7 @@
 
 ## 3. 計測と改善
 
-GA4の計測IDとSearch Console確認タグは公開用設定 `analytics-config.json` に保存。Googleアカウントはサイト所有者の `imagawa77@gmail.com`、LUNA NEWS専用のアカウント/プロパティを使用する。無関係な `t-i.jp` などの数値を混ぜない。ブラウザーの通常の認証済み管理画面から集計のみ読み取り、隠れた認証情報・Cookie・内部APIを抜き出さない。
+GA4の計測IDとSearch Console確認タグは公開用設定 `analytics-config.json` に保存。サイト所有者のGoogleアカウントで、LUNA NEWS専用のアカウント/プロパティを使用する。無関係な `t-i.jp` などの数値を混ぜない。ブラウザーの通常の認証済み管理画面から集計のみ読み取り、隠れた認証情報・Cookie・内部APIを抜き出さない。
 
 - Analytics account `413303642`、property `560577022`（LUNA NEWS Web）、stream `16192340260`、measurement `G-MFK6VWWXER`。
 - 管理/ホーム：https://analytics.google.com/analytics/web/#/a413303642p560577022/reports/intelligenthome
