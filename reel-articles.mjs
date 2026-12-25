@@ -5126,5 +5126,67 @@ export const reelArticles = [
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/092426-us-says-trade-truce-with-china-extended-till-jan-10-2027-ahead-of-trump-xi-meet"
     }
   ]
+},
+{
+  "type": "リールの詳しい解説",
+  "motif": "world",
+  "published": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "read": "3分",
+  "slug": "finland-russian-cruise-missile-shot-down-2026-12-26",
+  "category": "国際情勢",
+  "title": "フィンランドが撃墜した飛行物体、大統領「ロシアの巡航ミサイルの可能性が極めて高い」",
+  "description": "12月26日朝のリールから。フィンランド空軍が12月23日に撃墜した無人の飛行物体について、ストゥブ大統領がロシアの巡航ミサイルKh-101の可能性が極めて高いと述べました。分かっていることと、まだ確定していないことを整理します。",
+  "sourceDate": "AP・アルジャジーラ・Kyiv Independent：2026年12月23〜25日",
+  "reel": {
+    "id": "DhYzTQ2HjJA",
+    "title": "フィンランド大統領、撃墜対象はロシア巡航ミサイルと発表",
+    "date": "2026-12-26",
+    "slot": "朝",
+    "contentId": "9098c19a-3034-49dc-94e8-bd297a162875"
+  },
+  "correction": "訂正：動画は「ロシア巡航ミサイルであると発表」と断定していますが、ストゥブ大統領の説明は「可能性が極めて高い（highly likely）」で、調査は続いています。また動画の「フィンランドがロシアとの緊張を高めている」は不正確です。大統領は「フィンランドを狙った意図的な行為と考える理由は、今のところない」「フィンランドは直接の軍事的脅威に直面していない」と述べています。確認日：2026年12月26日。",
+  "points": [
+    "フィンランド空軍のF/A-18ホーネットが12月23日11時55分（現地時間）ごろ、東の国境から入った無人の飛行物体を撃墜した。けが人はいない。",
+    "ストゥブ大統領は12月25日、物体はロシアの空中発射型巡航ミサイルKh-101で、爆薬を積んでいた「可能性が極めて高い」と述べた。調査は継続中。",
+    "大統領は意図的な攻撃とみる理由は今のところないとし、外務省はロシア大使を呼んで説明を求めた。ロシア大統領府は調査結果を待つとしている。"
+  ],
+  "sections": [
+    [
+      "何が起きた？",
+      "12月23日の昼前、ロシアとの東の国境を越えてフィンランドの領空に入った無人の飛行物体を、空軍のF/A-18ホーネット戦闘機が追跡し、撃墜しました。撃墜は現地時間11時55分ごろ（日本時間18時55分ごろ）で、場所はフィンランド中部のピフティプダスから北東に約20キロのハヴッカマキ（行政上は北ポホヤンマー県ピュハヤルヴィ市）です。森林の多い人のまばらな地域で、けが人は出ていません。物体は30分あまりフィンランドの領空を飛んでいました。空軍司令官は、国内で敵対的な目標に発砲したのは第2次世界大戦以来初めてとみられると述べています。"
+    ],
+    [
+      "大統領は何と言った？",
+      "ストゥブ大統領は12月25日の記者会見とXへの投稿で、物体はロシアの巡航ミサイルKh-101で、爆薬を積んでいた「可能性が極めて高い」と述べました。Kh-101は戦略爆撃機から発射され、低空を飛ぶ長射程のミサイルで、ロシアがウクライナの都市やエネルギー施設への攻撃に多く使ってきたものです。一方で大統領は、フィンランドを狙った意図的な行為と考える理由は「少なくとも今のところ」ないと述べ、「フィンランドは直接の軍事的脅威に直面していない。ただ、極めて深刻で異例の出来事だ」と話しました。"
+    ],
+    [
+      "動画のどこが違う？",
+      "動画は「ロシア巡航ミサイルであると発表しました」と断定していますが、大統領の表現は「可能性が極めて高い」で、確定ではありません。また、動画の「フィンランドがロシアとの緊張を高めていることを示している」は、フィンランドが緊張をあおっているように聞こえ、大統領の説明とは逆の印象を与えます。大統領は意図的な攻撃とはみていないと述べており、フィンランドの対応は、外交ルートでの説明要求と調査が中心です。"
+    ],
+    [
+      "各国の反応と今後の確認点",
+      "フィンランドのヴァルトネン外相は、外務省がロシア大使を呼び、説明を求めたと明らかにしました。ロシア大統領府のペスコフ報道官は、調査の結果を待ってからコメントするとしています。北大西洋条約機構（NATO）のルッテ事務総長は、ロシアのウクライナ侵攻に伴う「また一つの危険な出来事」だとして、フィンランドとの連帯を表明しました。今後は、残骸の調査で機種と弾頭が確定するか、なぜフィンランド上空に入ったのか（誤作動や電波妨害の可能性を含む）、ロシアが公式に説明するかが焦点です。"
+    ]
+  ],
+  "caveat": "確認日：2026年12月26日。内容はAP（PBS掲載）、アルジャジーラ（AFP・AP・ロイター）、Kyiv Independent、フィンランド公共放送Yleの報道によります。フィンランド大統領府と空軍の発表文そのものは未確認です。調査は続いており、機種などの判断は今後変わる可能性があります。",
+  "sources": [
+    {
+      "name": "PBS NewsHour（AP）｜Finnish president says it's 'highly likely' downed object was a Russian cruise missile（2026年12月25日・英語）",
+      "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
+    },
+    {
+      "name": "Al Jazeera｜Finland says it likely shot down an armed Russian cruise missile（2026年12月25日・英語）",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+      "name": "Kyiv Independent｜Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says（2026年12月25日・英語）",
+      "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+    },
+    {
+      "name": "Yle｜Ilmavoimat: alas ammuttu kohde oli drooni tai ohjus, joka tuli itärajan yli（2026年12月23日・フィンランド語）",
+      "url": "https://yle.fi/a/74-20263911"
+    }
+  ]
 }
 ];
