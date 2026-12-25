@@ -7,7 +7,7 @@ const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?
 let tagged=0;
 for(const f of walk('dist').filter(f=>f.endsWith('.html'))){
  const html=fs.readFileSync(f,'utf8'),route=f.replaceAll('\\','/');
- const ads=route==='dist/index.html'||route.startsWith('dist/articles/');
+ const ads=(route==='dist/index.html'||route.startsWith('dist/articles/'))&&!html.includes('<meta name="robots" content="noindex">');
  assert.equal((html.match(/src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-8805410383938800"/g)||[]).length,ads?1:0,route);
  assert.equal(html.includes('src="/ads-privacy.js"'),ads,route);
  assert.ok(html.includes('name="google-adsense-account" content="ca-pub-8805410383938800"'));

@@ -1,11 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import {articles as guides} from './content.mjs';
-import {reelArticles} from './reel-articles.mjs';
+import {articles,reelArticles,isFull,isFullCategory} from './catalog.mjs';
 import {site} from './site-config.mjs';
 const ORIGIN=site.origin;
-const articles=[...reelArticles,...guides];
 const root=path.resolve('dist');
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const files=walk(root),html=files.filter(f=>f.endsWith('.html'));
@@ -27,7 +25,7 @@ const byDate=[...articles].sort((x,y)=>y.published.localeCompare(x.published)||y
 assert.ok(home.includes('<title>LUNA NEWS｜'));assert.ok(home.includes('"@type":"WebSite"'));
 const notFound=fs.readFileSync(path.join(root,'404.html'),'utf8');assert.ok(notFound.includes('<meta name="robots" content="noindex">'));
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-for(const a of articles)assert.ok(sitemap.includes(`<loc>${ORIGIN}/articles/${a.slug}/</loc><lastmod>${a.confirmedOn||a.published}</lastmod>`),`sitemap lastmod ${a.slug}`);
+for(const a of articles)assert.equal(isFull(a),sitemap.includes(`<loc>${ORIGIN}/articles/${a.slug}/</loc><lastmod>${a.confirmedOn||a.published}</lastmod>`),`sitemap lastmod ${a.slug}`);
 const feed=fs.readFileSync(path.join(root,'feed.xml'),'utf8');
 const feedDates=[...feed.matchAll(/<pubDate>([^<]+)<\/pubDate>/g)].map(m=>Date.parse(m[1]));
 assert.equal(feedDates.length,articles.length);assert.ok(feedDates.every((d,i)=>i===0||feedDates[i-1]>=d),'feed must be newest-first');
@@ -79,7 +77,8 @@ for(const a of reelArticles){
 }
 const sitemapUrls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 assert.equal(new Set(sitemapUrls).size,sitemapUrls.length,'sitemap URL 重複');
-assert.equal(sitemapUrls.length,html.length-1,'sitemap 件数がページ数（404除く）と一致しない');
+const indexable=html.filter(f=>!fs.readFileSync(f,'utf8').includes('<meta name="robots" content="noindex">'));
+assert.equal(sitemapUrls.length,indexable.length,'sitemap 件数が検索対象のページ数と一致しない');
 for(const u of sitemapUrls)assert.ok(canonicals.has(u)||u===ORIGIN+'/',`sitemap URL に対応ページがない: ${u}`);
 
 assert.equal((feed.match(/<item>/g)||[]).length,articles.length,'RSS item 数が記事数と一致しない');
@@ -96,7 +95,7 @@ for(const c of cats){
  assert.ok(text.includes('"@type":"CollectionPage"'),c);
  for(const a of articles.filter(x=>x.category===c))
   assert.ok(text.includes(`href="/articles/${a.slug}/"`),`カテゴリー一覧に記事がない: ${c} ${a.slug}`);
- assert.ok(sitemap.includes(`<loc>${ORIGIN}/category/${categorySlugs[c]}/</loc>`),`sitemapにカテゴリーがない: ${c}`);
+ assert.equal(isFullCategory(c),sitemap.includes(`<loc>${ORIGIN}/category/${categorySlugs[c]}/</loc>`),`sitemapにカテゴリーがない: ${c}`);
 }
 for(const a of articles){
  const text=fs.readFileSync(path.join(root,'articles',a.slug,'index.html'),'utf8');

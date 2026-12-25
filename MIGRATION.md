@@ -10,17 +10,27 @@
 | `contactEmail` | `null` ならSNSだけを窓口として案内する |
 | `hosting` | `openai-sites` / `cloudflare-pages` / `github-pages`。プライバシーページの表記に反映 |
 
+## 移行先
+
+Cloudflare Pagesのプロジェクト `luna-news-jp`（`https://luna-news-jp.pages.dev`）。`luna-news` と `lunanews` は他の人が使っている。
+
+- ビルドコマンド: `npm run build && npm run check`、出力先: `dist`、環境変数 `NODE_VERSION=22`
+- 手元から出す場合: `node build.mjs && node check.mjs` のあと `npx wrangler pages deploy dist --project-name luna-news-jp --branch main`
+
 ## 切り替え
 
-1. PCで準備済みの記事コミットとこのリポジトリの `main` を突き合わせ、足りない記事を取り込む。
-2. `site-config.json` の `origin` と `hosting` を書き換え、`node build.mjs`、`node check.mjs`、`node scripts/check-ads.mjs` を通す。`check.mjs` は、公開中だった61 URL（`migration/live-paths.txt`）の移行先と、旧ドメインの残りも確認する。
-3. 新しい配信先に `dist/` を公開し、新ドメインをつなぐ。`/ads.txt` と記事が開くことを確かめる。
-4. AdSenseの「サイト」に新ドメインを追加し、審査をリクエストする。
-5. Search Consoleに新ドメインを追加し、確認タグが変わる場合は `analytics-config.json` を直す。新しいサイトマップを送信する。
-6. `node scripts/migration.mjs rule` の内容で、旧ドメインのCloudflareに301転送ルールを作る。旧ホストのDNSレコードはプロキシを有効にする。
-7. `node scripts/migration.mjs check` で全URLの301と移行先を確かめ、Search Consoleの「アドレス変更」を実行する。転送は180日以上、できれば1年以上残す。
-8. GA4のデータストリームのURL、InstagramとThreadsのプロフィールのリンクを新ドメインに直す。
-9. `OPERATIONS.md` と `README.md` の本番URLと公開手順、定期実行の手順書を新しい公開先に合わせる。以前の公開先と `.github/workflows/pages.yml` の公開を止める。
+1. `node build.mjs`、`node check.mjs`、`node scripts/check-ads.mjs` を通す。`check.mjs` は、公開中だった61 URL（`migration/live-paths.txt`）の移行先と、旧ドメインの残りも確認する。
+2. Cloudflare Pagesに公開し、`/ads.txt`、`/sitemap.xml`、記事、案内ページが開くことを確かめる。
+3. `main` に反映する。GitHub Pagesにあった複製は、`scripts/moved.mjs` が作る移転案内だけに置き換わる。
+4. `node scripts/migration.mjs rule` の内容で、旧ドメインのCloudflareに301転送ルールを作る。旧ホストのDNSレコードはプロキシを有効にする。
+5. `node scripts/migration.mjs check` で全URLの301と移行先を確かめる。
+6. AdSenseの「サイト」に新しいサイトを追加し、審査をリクエストする。
+7. Search Consoleに新しいサイトを追加し、サイトマップを送信して「アドレス変更」を実行する。確認タグが変わる場合は `analytics-config.json` を直す。転送は180日以上、できれば1年以上残す。
+8. GA4のデータストリームのURL、InstagramとThreadsのプロフィールのリンクを直す。
+
+## 検索と広告の対象
+
+`catalog.mjs` で決める。本文が500字未満の記事と、記事が3本に満たないカテゴリー一覧は、読めるまま `noindex` にし、サイトマップと広告から外す。加筆や追加で基準を超えると自動で戻る。
 
 ## 戻し方
 
