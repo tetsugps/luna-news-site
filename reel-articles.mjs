@@ -4969,9 +4969,9 @@ export const reelArticles = [
   "read": "3分",
   "slug": "south-africa-lightning-soccer-tournament-2026-12-25",
   "category": "国際情勢",
-  "title": "南アフリカのサッカー大会で落雷、6人死亡。負傷者数は報道で幅、大会は中止に",
+  "title": "南アフリカのサッカー大会で落雷、6人死亡。負傷者数は報道で幅",
   "description": "12月25日朝のリールから。南アフリカ・リンポポ州のスポーツ場で12月23日に落雷があり、6人が死亡しました。負傷者数の食い違いと、屋外スポーツの落雷対策を整理します。",
-  "sourceDate": "Reuters・Al Jazeera：2026年12月23〜24日",
+  "sourceDate": "Al Jazeera・IOL：2026年12月23日",
   "reel": {
     "id": "DhWOcLow_Uo",
     "title": "南アフリカのサッカーツアーで雷が6人死亡",
@@ -4979,16 +4979,16 @@ export const reelArticles = [
     "slot": "朝",
     "contentId": "fef9af6e-fa7d-42e2-9b06-02219fe8e018"
   },
-  "correction": "補足：負傷者数は報道によって幅があります。初期報道では少なくとも11人、その後の報道では16〜18人とするものもあります。動画の「11人」は初期報道の数字です。確認日：2026年12月25日。",
+  "correction": "訂正・補足：動画・表紙の「サッカーツアー」は誤りで、正しくは地元の村で開かれていたサッカー大会（セクゴセセ・フットボールカップ）です。負傷者数は郡の発表では11人で、16人とする地元報道もあります。確認日：2026年12月25日。",
   "points": [
     "12月23日、南アフリカ北部リンポポ州ラファレロ村のスポーツ場で、サッカー大会の開催中に落雷があり6人が死亡した。アマチュア選手も含まれると報じられている。",
-    "負傷者は少なくとも11人で、その後の報道では16〜18人とするものもあり、数には幅がある。大会は中止された。",
+    "負傷者は郡の発表で11人。16人とする地元報道もあり、数には幅がある。",
     "現場はヨハネスブルクの北東約430キロ。南アフリカでは夏の雷雨期に屋外行事での落雷事故が繰り返し起きている。"
   ],
   "sections": [
     [
       "何が起きた？",
-      "2026年12月23日、南アフリカ北部リンポポ州のラファレロ村にあるスポーツ場で落雷があり、6人が死亡しました。現場では地元のアマチュアサッカー大会「セクゴセセ・フットボールカップ」が開かれており、死亡者には選手も含まれると報じられています。負傷者は少なくとも11人で、病院に搬送されました。その後の報道では負傷者を16〜18人とするものもあり、最終的な数はまだ固まっていません。大会は中止されました。"
+      "2026年12月23日、南アフリカ北部リンポポ州のラファレロ村にあるスポーツ場で落雷があり、6人が死亡しました。現場では地元のアマチュアサッカー大会「セクゴセセ・フットボールカップ」が開かれており、死亡者には選手も含まれると報じられています。負傷者は少なくとも11人で、病院に搬送されました。16人とする地元報道もあり、最終的な数はまだ固まっていません。南アフリカ気象局は当日、リンポポ州に激しい雷雨の警報を出していました。"
     ],
     [
       "現場と背景",
@@ -4996,18 +4996,18 @@ export const reelArticles = [
     ],
     [
       "落雷事故の教訓",
-      "屋外行事の落雷対策では、雷鳴が聞こえたら30分以上は屋内や車内に避難する「30-30ルール」などが知られています。南アフリカでは過去にも、サッカーの試合や学校行事での落雷による集団死傷事故が報じられてきました。今回の事故を受け、地元当局や大会主催者の安全対策の検証が焦点になります。"
+      "屋外行事の落雷対策では、稲光から雷鳴までが30秒未満なら頑丈な建物や車内に避難し、最後の雷鳴から30分は屋外に戻らない「30-30ルール」が知られています。南アフリカでは過去にも、サッカーの試合や学校行事での落雷による集団死傷事故が報じられてきました。今回の事故を受け、地元当局や大会主催者の安全対策の検証が焦点になります。"
     ],
     [
       "今後の確認点",
       "負傷者の最終的な人数と容体、落雷当時の気象警報の有無、主催者側の中断・避難判断の経緯が今後の確認点です。犠牲者の身元や葬儀の予定についても、地元当局の発表が待たれます。"
     ]
   ],
-  "caveat": "確認日：2026年12月25日。内容はReuters、Al Jazeeraなどの2026年12月23〜24日付報道によります。負傷者数は報道機関によって異なります。",
+  "caveat": "確認日：2026年12月25日。内容はAl Jazeera（AFP）、IOL、The Citizenの2026年12月23日付報道によります。モパニ郡の発表文そのものは未確認です。負傷者数は報道機関によって異なります。",
   "sources": [
     {
-      "name": "Reuters｜Six killed after lightning strikes soccer game in South Africa（2026年12月24日・英語）",
-      "url": "https://www.reuters.com/business/environment/six-killed-after-lightning-strikes-soccer-game-south-africa-2026-12-24/"
+      "name": "IOL｜Six killed, 11 injured by lightning strike during soccer match in Limpopo village（2026年12月23日・英語）",
+      "url": "https://iol.co.za/news/south-africa/2026-12-23-just-in-six-killed-11-injured-by-lightning-strike-during-soccer-match-in-limpopo-village/"
     },
     {
       "name": "Al Jazeera｜Six killed in South Africa by lightning strike during football match（2026年12月23日・英語）",
@@ -5025,7 +5025,7 @@ export const reelArticles = [
   "category": "スポーツ",
   "title": "アフリカ初の柔道世界王者ルーニフィ氏が48歳で死去。2001年ミュンヘン60キロ級の金メダリスト",
   "description": "12月25日昼のリールから。チュニジアのアニス・ルーニフィ氏が12月24日にベルギーで死去しました。アフリカ柔道史に残る2001年の世界選手権優勝を振り返ります。",
-  "sourceDate": "Reuters・African Judo Union：2026年12月24日",
+  "sourceDate": "Nessma・国際柔道連盟（IJF）殿堂ページ：2026年12月24日",
   "reel": {
     "id": "DhW3ozURmA5",
     "title": "アフリカ初の世界柔道チャンピオン・ルーニフィ氏死去",
@@ -5035,14 +5035,14 @@ export const reelArticles = [
   },
   "correction": "補足：死因については心停止との報道もありますが、公式発表で確定していないため、この記事では断定していません。確認日：2026年12月25日。",
   "points": [
-    "チュニジアのアニス・ルーニフィ氏が12月24日朝、ベルギーのブリュッセルで48歳で死去した。国際柔道連盟（IJF）とチュニジア五輪委員会が発表した。",
+    "チュニジアのアニス・ルーニフィ氏が12月24日朝、ベルギーのブリュッセルで48歳で死去した。チュニジア国内オリンピック委員会が発表した。",
     "ルーニフィ氏は2001年ミュンヘン世界選手権60キロ級で優勝し、アフリカ初の柔道世界王者となった。その後もアフリカ出身の世界王者は現れていない。",
     "1978年1月7日生まれ。死因は心停止との報道もあるが、公式には確定していない。"
   ],
   "sections": [
     [
       "何が発表された？",
-      "チュニジアの柔道家アニス・ルーニフィ氏が2026年12月24日朝、ベルギーの首都ブリュッセルで48歳で亡くなりました。国際柔道連盟（IJF）とチュニジア五輪委員会が死去を発表し、アフリカ柔道連盟も追悼の声明を出しています。死因については心停止との報道もありますが、公式発表では確定しておらず、詳細は明らかになっていません。"
+      "チュニジアの柔道家アニス・ルーニフィ氏が2026年12月24日朝、ベルギーの首都ブリュッセルで48歳で亡くなりました。チュニジア国内オリンピック委員会が死去を発表し、12月26日に予定していた行事を延期しました。死因については心停止との報道もありますが、公式発表では確定しておらず、詳細は明らかになっていません。"
     ],
     [
       "2001年ミュンヘンの金メダル",
@@ -5050,22 +5050,22 @@ export const reelArticles = [
     ],
     [
       "アフリカ柔道への足跡",
-      "アフリカ柔道連盟は追悼文で、ルーニフィ氏を「私たちの最初の世界王者」と呼び、その功績をたたえました。チュニジアはアフリカの中では柔道の盛んな国の一つで、ルーニフィ氏の優勝は後進の選手たちにとって到達可能な目標の証明となりました。引退後も柔道界との関わりを続けていたと報じられています。"
+      "ルーニフィ氏は2018年に国際柔道連盟（IJF）の殿堂入りを果たしました。チュニジアはアフリカの中では柔道の盛んな国の一つで、ルーニフィ氏の優勝は後進の選手たちにとって到達可能な目標の証明となりました。引退後はチュニジア代表の監督を務め、2022年からはイラク柔道連盟で指導していたとされます。"
     ],
     [
       "今後の確認点",
       "葬儀の日程や場所、死因の公式な発表があるかが今後の確認点です。IJFやチュニジア柔道連盟による追悼行事の有無も注目されます。"
     ]
   ],
-  "caveat": "確認日：2026年12月25日。内容はReuters、アフリカ柔道連盟などの2026年12月24日付発表・報道によります。死因は公式に確定していません。",
+  "caveat": "確認日：2026年12月25日。死去はチュニジアのNessmaなどの2026年12月24日付報道（チュニジア国内オリンピック委員会の発表）、経歴はIJF殿堂ページとJudoInsideによります。IJFの追悼発表は未確認です。死因は公式に確定していません。",
   "sources": [
     {
-      "name": "Reuters｜Africa's first world judo champion Lounifi dies aged 48（2026年12月24日・英語）",
-      "url": "https://www.reuters.com/sports/africas-first-world-judo-champion-lounifi-dies-aged-48-2026-12-24/"
+      "name": "Nessma｜Former world champion Anis Lounifi passes away（2026年12月24日・英語）",
+      "url": "https://www.nessma.tv/en/sport/actu/former-world-champion-anis-lounifi-passes-away/612594"
     },
     {
-      "name": "African Judo Union｜African Judo mourns Anis Lounifi, our first world champion（英語）",
-      "url": "https://www.africajudo.org/news/show/african-judo-mourns-anis-lounifi-our-first-world-champion"
+      "name": "国際柔道連盟（IJF）｜Hall of Fame: Anis Lounifi（英語）",
+      "url": "https://www.ijf.org/history/hall-of-fame/1005"
     }
   ]
 },
@@ -5079,7 +5079,7 @@ export const reelArticles = [
   "category": "経済",
   "title": "米中、貿易休戦を6か月延長し2027年7月10日まで。関税低位とレアアース緩和を維持",
   "description": "12月25日夕方のリールから。米中が貿易休戦を2027年7月10日まで6か月延長しました。合意の中身と、残るAIチップ規制の摩擦を整理します。",
-  "sourceDate": "Al Jazeera・The Hindu：2026年12月24日",
+  "sourceDate": "AP・SCMP：2026年12月23〜24日",
   "reel": {
     "id": "DhXMWFcwoGV",
     "title": "米中が貿易休戦を6か月延長",
@@ -5087,16 +5087,16 @@ export const reelArticles = [
     "slot": "夕方",
     "contentId": "fddbbff4-fbf5-411a-b650-211de9a43c4d"
   },
-  "correction": "補足：延長の期限は2027年7月10日までで、当初期限は2027年1月10日でした。米側が12月23日に発表し、中国商務部が12月24日に確認しています。確認日：2026年12月25日。",
+  "correction": "補足：延長後の期限は2027年7月10日です。休戦はもともと2026年11月10日までの1年間で、9月に2027年1月10日まで延長されており、今回は2回目の延長です。米側が12月23日に発表し、中国商務部が12月24日に確認しています。確認日：2026年12月25日。",
   "points": [
-    "米中は貿易休戦を2027年7月10日まで6か月延長した。当初期限は2027年1月10日だった。",
+    "米中は貿易休戦を2027年7月10日まで6か月延長した。延長前の期限は2027年1月10日で、延長は2回目。",
     "米側はベッセント財務長官とグリア通商代表（USTR）が12月23日に発表し、中国商務部が12月24日に合意を確認した。",
     "関税の低位維持とレアアースなどの輸出規制緩和が柱。AIチップ規制を巡る摩擦は残っている。"
   ],
   "sections": [
     [
       "何が合意された？",
-      "米国と中国は、貿易を巡る休戦を2027年7月10日まで6か月延長することで合意しました。当初の期限は2027年1月10日で、期限切れが近づく中での延長決定です。米側はベッセント財務長官とグリア通商代表部（USTR）代表が12月23日に発表し、中国商務部も12月24日に合意を確認しました。両国は、決定により世界経済の不確実性が和らぐとしています。"
+      "米国と中国は、貿易を巡る休戦を2027年7月10日まで6か月延長することで合意しました。休戦は2025年秋に韓国・釜山での米中首脳会談で合意したもので、当初は2026年11月10日まで、9月に2027年1月10日まで延長されていました。今回は期限切れが近づく中での2回目の延長です。米側はベッセント財務長官とグリア通商代表部（USTR）代表が12月23日に発表し、中国商務部も12月24日に合意を確認しました。米側の声明は、延長が「経済への不必要な混乱を避ける」としています。"
     ],
     [
       "休戦の中身",
@@ -5111,15 +5111,19 @@ export const reelArticles = [
       "今後は、関税水準や輸出規制緩和の細目が公式文書でどう示されるか、AIチップ規制で歩み寄りがあるか、期限切れ前に恒久的な枠組みへの移行が議論されるかが焦点です。日本企業にとっても、レアアース調達と対米輸出の前提条件が半年先まで見通せることになります。"
     ]
   ],
-  "caveat": "確認日：2026年12月25日。内容はAl Jazeera、The Hinduなどの2026年12月24日付報道によります。合意の細目は今後の公式発表で変わる可能性があります。",
+  "caveat": "確認日：2026年12月25日。内容はAP（CTV掲載）、SCMP、S&P Globalの報道によります。米財務省・USTRの声明文と中国商務部の発表文そのものは未確認です。合意の細目は今後の公式発表で変わる可能性があります。",
   "sources": [
     {
-      "name": "Al Jazeera｜US and China extend trade truce by 6 months, Trump administration says（2026年12月24日・英語）",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      "name": "CTV News（AP）｜Trump administration says the US and China have agreed to extend their trade truce for 6 months（2026年12月23日・英語）",
+      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
     },
     {
-      "name": "The Hindu｜US, China agree to extend their trade truce for 6 months until July（2026年12月24日・英語）",
-      "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece"
+      "name": "SCMP｜Beijing says US, China to extend trade truce as chip, rare earth disputes linger（2026年12月24日・英語）",
+      "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
+    },
+    {
+      "name": "S&P Global｜US says trade truce with China extended till Jan. 10, 2027（2026年9月24日・英語）",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/092426-us-says-trade-truce-with-china-extended-till-jan-10-2027-ahead-of-trump-xi-meet"
     }
   ]
 }
