@@ -3716,7 +3716,7 @@ export const reelArticles = [
     "slug": "avengers-doomsday-world-premiere-los-angeles-2026",
     "category": "国際情勢",
     "title": "『アベンジャーズ/ドゥームズデイ』LAでワールドプレミア。一般公開は12月18日",
-    "description": "12月15日昼のリールから。動画の作品名の誤りを訂正し、ロサンゼルスでの初披露と、日本を含む劇場公開日を分けて整理します。",
+    "description": "映画『アベンジャーズ/ドゥームズデイ』の世界初の上映会が2026年12月14日にロサンゼルス近郊で開かれました。日米同時公開は12月18日。プレミアと一般公開の違いも説明します。",
     "sourceDate": "Good Morning America：2026年12月15日／マーベル日本公式：12月15日確認",
     "confirmedOn": "2026-12-15",
     "reel": {
@@ -3774,7 +3774,7 @@ export const reelArticles = [
     "slug": "south-africa-u19-women-t20-world-cup-squad-2027",
     "category": "スポーツ",
     "title": "南アフリカU19女子、T20ワールドカップ代表15人を発表。初戦は1月22日",
-    "description": "12月15日夕方のリールから。動画で「今後発表」とした試合日程はすでに公表済みです。代表の顔ぶれと1次グループの3試合を整理します。",
+    "description": "2027年1月に始まるクリケットU19女子T20ワールドカップの南アフリカ代表15人。主将や注目選手、パキスタン、サモア、ニュージーランドと戦う1次グループの日程を紹介します。",
     "sourceDate": "ICC：2026年12月14日（代表発表）・10月21日（大会日程）",
     "confirmedOn": "2026-12-15",
     "reel": {
@@ -3836,7 +3836,7 @@ export const reelArticles = [
     "slug": "pope-leo-xiv-seven-new-cardinals-february-2027",
     "category": "国際情勢",
     "title": "教皇レオ14世、新たな枢機卿7人を発表。「司教の任命」とは何が違う？",
-    "description": "12月14日朝のリールから。動画の「新司教」は「新枢機卿」の誤りです。バチカンの発表をもとに、7人の顔ぶれと2月22日の予定を整理します。",
+    "description": "教皇レオ14世が2027年2月に任命する新しい枢機卿7人の顔ぶれ。ニューヨークやパリの大司教が選ばれました。枢機卿と司教の違い、次の教皇を選ぶ仕組みも説明します。",
     "sourceDate": "バチカン公式「お告げの祈り」：2026年12月13日",
     "confirmedOn": "2026-12-15",
     "reel": {
@@ -3894,7 +3894,7 @@ export const reelArticles = [
     "slug": "unicef-child-homicide-latin-america-caribbean-2026",
     "category": "国際情勢",
     "title": "中南米・カリブ海の子どもの殺人被害率、世界平均の3倍超。UNICEF報告の読み方",
-    "description": "12月16日朝のリールから。10万人あたり7.1人と2.1人という数字の意味、国別データを比べるときの注意、UNICEFが求める対策を整理します。",
+    "description": "中南米とカリブ海で、子どもと若者の殺人被害率が世界平均の3倍を超えることがUNICEFの報告でわかりました。10万人あたり7.1人という数字の意味と、求められる対策を解説します。",
     "sourceDate": "UNICEF：2026年12月15日",
     "confirmedOn": "2026-12-16",
     "reel": {
@@ -3956,7 +3956,7 @@ export const reelArticles = [
     "slug": "g20-miami-summit-doral-declaration-2026",
     "category": "国際情勢",
     "title": "G20マイアミ首脳会議が閉幕。「ドラル宣言」に書かれたこと、書かれなかったこと",
-    "description": "12月15日朝のリールの続報です。会議は首脳宣言を採択して終わりました。賛同国の一覧、貿易とエネルギーの内容、次の議長国をホワイトハウスの公表文から整理します。",
+    "description": "2026年12月にフロリダ州で開かれたG20首脳会議は「ドラル宣言」を採択しました。どの国が賛同し、貿易やエネルギーについて何を決め、次の議長国はどこか。公表された文書から解説します。",
     "sourceDate": "ホワイトハウス・EU理事会：2026年12月15日",
     "confirmedOn": "2026-12-16",
     "reel": {
@@ -4018,7 +4018,7 @@ export const reelArticles = [
     "slug": "south-africa-constitutional-court-rape-law-consent-2026",
     "category": "国際情勢",
     "title": "南アフリカ憲法裁、レイプ罪の規定を一部違憲に。「同意があると思った」はどう扱われる？",
-    "description": "12月16日昼のリールから。法律が廃止されたわけではありません。違憲とされた範囲、24か月の猶予、対象にならなかった罪を判決文から整理します。",
+    "description": "南アフリカの憲法裁判所が、レイプ罪の規定の一部を憲法違反と判断しました。「同意があると思った」という言い分がどう扱われてきたのか、法改正の期限とあわせて説明します。",
     "sourceDate": "南アフリカ憲法裁判所 判決［2026］ZACC 46：2026年12月15日",
     "confirmedOn": "2026-12-16",
     "reel": {
@@ -4080,7 +4080,7 @@ export const reelArticles = [
     "slug": "putin-g20-miami-video-address-2026",
     "category": "国際情勢",
     "title": "プーチン氏はG20で何を話した？ビデオ演説の中身と、各国首脳の反応",
-    "description": "12月13日昼のリールの続報です。現地には行かず、約7分半のビデオ演説で参加しました。発言の要点と、過去のオンライン参加の例を整理します。",
+    "description": "プーチン大統領は2026年のG20首脳会議に出席せず、約7分半のビデオ演説をしました。制裁への批判や「侵攻ではない」という主張と、英国やカナダの首脳の反論をまとめます。",
     "sourceDate": "演説：2026年12月14日（現地時間）",
     "confirmedOn": "2026-12-16",
     "reel": {
@@ -4162,7 +4162,7 @@ export const reelArticles = [
     "slug": "g20-doral-declaration-ukraine-omitted-comparison-2026",
     "category": "国際情勢",
     "title": "G20首脳宣言に「ウクライナ」の文字なし。過去4回の宣言とどう違う？",
-    "description": "12月16日夕方のリールから。会議では多くの首脳がウクライナに触れました。宣言に何が書かれ、何が書かれなかったのかを、2022年からの宣言と比べます。",
+    "description": "2026年のG20首脳宣言には「ウクライナ」の文字がありませんでした。バリ、ニューデリー、リオデジャネイロ、ヨハネスブルクの過去4回の宣言と、表現がどう変わってきたかを比べます。",
     "sourceDate": "ドラル宣言：2026年12月15日（現地時間）",
     "confirmedOn": "2026-12-16",
     "reel": {
@@ -4244,7 +4244,7 @@ export const reelArticles = [
     "slug": "adb-safdar-parvez-southeast-asia-director-general-2026",
     "category": "国際情勢",
     "title": "ADBの東南アジア局長にサフダル・パルベズ氏。どんな仕事を担う？",
-    "description": "12月17日朝のリールから。担当する9か国、これまでの経歴、発表に書かれていないことを、アジア開発銀行（ADB）の公式発表で確かめます。",
+    "description": "アジア開発銀行（ADB）の東南アジア局長に、サフダル・パルベズ氏が就きます。担当する9か国、これまでの経歴、国際開発金融機関の局長がどんな仕事をするのかを解説します。",
     "sourceDate": "アジア開発銀行（ADB）の発表：2026年12月16日",
     "confirmedOn": "2026-12-17",
     "reel": {
@@ -4298,7 +4298,7 @@ export const reelArticles = [
     "slug": "pakistan-open-data-inventory-116th-2026",
     "category": "国際情勢",
     "title": "パキスタンのオープンデータ順位が149位から116位に。何が良くなった？",
-    "description": "12月13日昼のリールから。「33位」になったのではなく、33ランク上がって116位です。点数の内訳と、評価方法の変更という注意点を整理します。",
+    "description": "統計の公開度を測る国際指標ODINで、パキスタンが149位から116位に上がりました。点数が伸びた分野と、評価方法の変更で上がった分をどう見るかを説明します。",
     "sourceDate": "ODIN 2026/27の結果公表：2026年12月9日",
     "confirmedOn": "2026-12-17",
     "reel": {
@@ -4364,7 +4364,7 @@ export const reelArticles = [
     "slug": "england-mckinney-tribe-south-africa-first-test-2026",
     "category": "スポーツ",
     "title": "イングランド、南アフリカ戦の前日に選手交代。マッキニー選手が骨折で離脱",
-    "description": "12月17日昼のリールから。クリケットの代表に誰が入り、誰が外れたのか。世界テスト選手権での両チームの位置も整理します。",
+    "description": "クリケットのイングランド代表は南アフリカとの第1テストの前日、骨折したマッキニー選手に代えてトライブ選手を加えました。交代の影響と、世界テスト選手権での両チームの位置を解説します。",
     "sourceDate": "イングランド・ウェールズ・クリケット委員会（ECB）の発表：2026年12月16日",
     "confirmedOn": "2026-12-17",
     "reel": {
@@ -4430,7 +4430,7 @@ export const reelArticles = [
     "slug": "netflix-us-rights-mens-world-cup-2030-2034",
     "category": "スポーツ",
     "title": "サッカー男子W杯、米国では2030年からNetflixに？分かったことと未発表のこと",
-    "description": "12月12日朝のリールから。対象は米国での放映権で、日本の話ではありません。金額、無料で見られるのか、正式発表の有無を整理します。",
+    "description": "Netflixが2030年と2034年のサッカー男子ワールドカップの米国での放映権を得たと報じられました。35億〜40億ドルという金額、無料で見られるのか、日本への影響をまとめます。",
     "sourceDate": "米メディア各社の報道：2026年12月11日",
     "confirmedOn": "2026-12-17",
     "reel": {
@@ -4496,7 +4496,7 @@ export const reelArticles = [
     "slug": "africa-slots-fifa-world-cup-2030-qualifying",
     "category": "スポーツ",
     "title": "2030年W杯、アフリカは9枠のまま。増えたのは「プレーオフの1枠」",
-    "description": "12月17日夕方のリールから。9枠には開催国モロッコが含まれます。前回大会との違いと、最後の2枠を決めるプレーオフの仕組みを整理します。",
+    "description": "2030年サッカーワールドカップのアフリカの出場枠は、直接出場が9、大陸間プレーオフが2。開催国モロッコの扱い、2026年大会との違い、最大11チームが出る条件を説明します。",
     "sourceDate": "国際サッカー連盟（FIFA）の発表：2026年12月16日",
     "confirmedOn": "2026-12-17",
     "reel": {
@@ -4562,7 +4562,7 @@ export const reelArticles = [
     "slug": "china-wto-25-years-trade-2026",
     "category": "経済",
     "title": "中国のWTO加盟から25年。輸出は世界一、評価は分かれる",
-    "description": "12月11日夕方のリールから。中国政府が強調する成果と、米国の批判、世界貿易機関（WTO）の統計を分けて整理します。",
+    "description": "中国が世界貿易機関（WTO）に加盟して2026年12月で25年。輸出額は世界一になりました。中国が誇る成果と、「国家主導の経済のまま」とする米国の批判を、統計とともに見ます。",
     "sourceDate": "中国商務省の記者会見：2026年12月10日",
     "confirmedOn": "2026-12-17",
     "reel": {
@@ -4636,7 +4636,7 @@ export const reelArticles = [
     "slug": "south-africa-lamola-kenya-nigeria-g20-silence-2026",
     "category": "国際情勢",
     "title": "G20から外された南アフリカ、出席したケニアとナイジェリアの「沈黙」に遺憾",
-    "description": "12月18日朝のリールから。G20から除外されたのはケニアとナイジェリアではなく南アフリカです。ラモラ外相の発言と、ケニア・ナイジェリア側の反応を整理します。",
+    "description": "2026年のG20に招かれなかった南アフリカ。出席したケニアとナイジェリアがそのことに触れなかったのを、ラモラ外相が「残念」と述べました。両国の反応と、アフリカ内の温度差を解説します。",
     "sourceDate": "ラモラ外相の南アフリカ放送協会（SABC）への発言：2026年12月16日",
     "confirmedOn": "2026-12-18",
     "reel": {
@@ -4702,7 +4702,7 @@ export const reelArticles = [
     "slug": "canada-north-star-foreign-policy-2026",
     "category": "国際情勢",
     "title": "カナダが20年ぶりの外交政策「ノーススター」 米国への依存を減らし、取引先を広げる",
-    "description": "12月11日朝のリールから。カナダのアナンド外相が12月9日に発表した外交政策「ノーススター」の3つの柱と6つの取り組み、米国・中国への姿勢を、政府の公式文書をもとに整理します。",
+    "description": "カナダが2026年12月に発表した外交政策「ノーススター」。米国以外への輸出を2035年までに倍増させる目標や3つの柱、米国や中国との付き合い方を、政府の文書から読み解きます。",
     "sourceDate": "カナダ政府「North Star: Canada’s Foreign Policy」（2026年12月9日発表）",
     "confirmedOn": "2026-12-18",
     "reel": {
@@ -4764,7 +4764,7 @@ export const reelArticles = [
     "slug": "oceania-cruises-2028-2029-around-the-world-grand-voyages",
     "category": "経済",
     "title": "オセアニア・クルーズ、2028・2029年の世界一周の航路を公表。発表は「初めて」ではない",
-    "description": "12月11日昼のリールから。180日の世界一周2本と4つの長期航路の中身、5月の第一報との違い、料金に含まれるものを、同社の発表文で整理します。",
+    "description": "オセアニア・クルーズが2028年と2029年の世界一周クルーズ（各180日）の航路を公表しました。寄港地、新造船オーレリア、料金に含まれるもの、4つの長期航路を紹介します。",
     "sourceDate": "オセアニア・クルーズの発表（PR Newswire）：2026年12月9日",
     "confirmedOn": "2026-12-18",
     "reel": {
@@ -4826,7 +4826,7 @@ export const reelArticles = [
     "slug": "hokkaido-east-offshore-earthquake-shikotan-2026-12-18",
     "category": "環境・科学",
     "title": "北海道東方沖でM7.4、別海町で震度5強。「後発地震注意情報」も発表",
-    "description": "12月19日朝のリールから。色丹島付近を震源とする18日夜の地震について、気象庁の発表をもとに規模の更新、各地の揺れ、津波の状況、1週間の備えを整理します。",
+    "description": "2026年12月18日夜、北海道東方沖でM7.4の地震があり、別海町で震度5強を観測しました。各地の震度、津波の有無、後発地震注意情報の意味と、1週間の備えをまとめます。",
     "sourceDate": "気象庁の地震情報：2026年12月18日22時10分／北海道・三陸沖後発地震注意情報：12月19日0時15分",
     "confirmedOn": "2026-12-19",
     "reel": {
@@ -4904,7 +4904,7 @@ export const reelArticles = [
     "slug": "us-caribbean-boat-strike-three-killed-2026-12-17",
     "category": "国際情勢",
     "title": "米軍がカリブ海の小型船を攻撃、3人死亡。米側の主張と未確認の点を分ける",
-    "description": "12月19日昼のリールから。米南方軍が17日に実施したと発表した攻撃について、発表で確認できること、証拠が示されていない点、2025年9月から続く一連の攻撃の位置づけを整理します。",
+    "description": "米軍が2026年12月17日、カリブ海で小型船を攻撃し3人が死亡しました。麻薬の密輸船だとする米側の主張に証拠は示されたのか。2025年9月から続く攻撃と、合法性をめぐる議論を解説します。",
     "sourceDate": "米南方軍の発表：2026年12月18日（攻撃は12月17日）",
     "confirmedOn": "2026-12-19",
     "reel": {
@@ -4966,7 +4966,7 @@ export const reelArticles = [
     "slug": "india-us-canada-eu-trade-deals-goyal-2026",
     "category": "経済",
     "title": "インド、米国・カナダ・EUと貿易協定。「世界経済の約半分」は何を意味する？",
-    "description": "12月19日夕方のリールから。ゴヤル商工相が「ハットトリック」と呼んだ3つの協定について、合意の日付、署名・発効までの段階の違い、「優先的アクセス」の中身を整理します。",
+    "description": "インドは2026年12月、カナダ、米国、EUとの貿易協定の交渉を5日間で相次いでまとめました。それぞれの協定の段階と、関税がいつ下がるのか、「世界経済の半分」の意味を説明します。",
     "sourceDate": "インド商工相の記者会見：2026年12月18日（金）",
     "confirmedOn": "2026-12-19",
     "reel": {
@@ -5012,7 +5012,7 @@ export const reelArticles = [
       },
       {
         "name": "Business Today｜It’s a hat trick: Piyush Goyal on India finalising trade pacts with US, Canada and EU（2026年12月18日・英語）",
-        "url": "https://www.businesstoday.in/amp/latest/economy/story/its-a-hat-trick-piyush-goyal-on-india-finalising-trade-pacts-with-us-canada-and-eu-574323-2026-12-18"
+        "url": "https://www.businesstoday.in/latest/economy/story/its-a-hat-trick-piyush-goyal-on-india-finalising-trade-pacts-with-us-canada-and-eu-574323-2026-12-18"
       },
       {
         "name": "Times of Oman｜Hat-trick of trade agreements to give India preferential access to nearly 50％ of global economy: Piyush Goyal（2026年12月・英語）",
@@ -5157,7 +5157,7 @@ export const reelArticles = [
     "slug": "ecuador-el-nino-floods-missing-search-2026-12-20",
     "category": "環境・科学",
     "title": "エクアドル洪水で行方不明者を捜索。死者・行方不明の数は集計範囲で異なる",
-    "description": "12月20日夕方のリールから。エルニーニョに伴う大雨で洪水が起きたエクアドル西部について、捜索の状況と、報道で異なる死者・行方不明者数の読み方を整理します。",
+    "description": "エルニーニョによる大雨で、エクアドル西部のサンビセンテとマンタで洪水が起き、少なくとも11人が亡くなりました。捜索の状況と、全国の死者数との違い、非常事態宣言の内容をまとめます。",
     "sourceDate": "Al Jazeera・The Straits Times（AP）・swissinfo（EFE）：2026年12月19日",
     "reel": {
       "id": "DhKUTWpvM54",
@@ -5215,7 +5215,7 @@ export const reelArticles = [
     "slug": "india-modi-trade-deals-45-percent-2026-12-21",
     "category": "経済",
     "title": "モディ首相「貿易協定で世界経済の45％に門戸」。市場は1,500兆ルピー規模",
-    "description": "12月21日朝のリールから。インドのモディ首相が与党会合で述べた貿易協定の成果について、45％という数字の意味、1,500兆ルピーという市場規模、協定相手の内訳を整理します。",
+    "description": "インドのモディ首相が「世界経済の45％に門戸を開いた」と述べた貿易協定。EU、カナダ、米国という相手と、1500兆ルピーという市場の規模、インド経済にとっての意味を解説します。",
     "sourceDate": "The Tribune India・Deccan Herald・The Times of India：2026年12月20日",
     "reel": {
       "id": "DhL7Qs0BfZH",
@@ -5273,7 +5273,7 @@ export const reelArticles = [
     "slug": "israel-eisenkot-condemns-tel-aviv-protest-violence-2026-12-21",
     "category": "国際情勢",
     "title": "イスラエル新首相アイゼンコット氏、テルアビブ抗議の暴力化を非難。警察官43人負傷",
-    "description": "12月21日昼のリールから。12月19日夜にテルアビブで起きた反政府デモの暴力化と、アイゼンコット首相の非難、ネタニヤフ前首相側との応酬を整理します。",
+    "description": "2026年12月19日、テルアビブで反政府デモの一部が暴力化し、警察官43人が負傷しました。就任したばかりのアイゼンコット首相の対応と、ネタニヤフ前首相側との対立を説明します。",
     "sourceDate": "The Hindu・Arab News：2026年12月20日／South China Morning Post：12月21日確認",
     "reel": {
       "id": "DhMkdbiN0EZ",
@@ -5331,7 +5331,7 @@ export const reelArticles = [
     "slug": "malaysia-barisan-nasional-withdraws-support-anwar-2026-12-21",
     "category": "国際情勢",
     "title": "マレーシア与党連合BNがアンワール政権支持を撤回。閣僚全員辞任へ、過半数は維持の見通し",
-    "description": "12月21日夕方のリールから。マレーシアのバリアンナショナル（BN）がアンワール首相への信任を失ったとして連立を離脱した件について、理由と議会の勢力図、早期選挙の可能性を整理します。",
+    "description": "マレーシアの与党連合バリアンナショナル（BN）が連立を離れ、閣僚の全員辞任を表明しました。離脱の理由、アンワール首相が過半数を保てるのか、早期の総選挙の可能性を解説します。",
     "sourceDate": "Al Jazeera・Nikkei Asia・Channel News Asia：2026年12月21日",
     "reel": {
       "id": "DhM5FzJhi5r",
@@ -5389,7 +5389,7 @@ export const reelArticles = [
     "slug": "india-modi-winter-session-trade-deals-2026-12-22",
     "category": "経済",
     "title": "モディ首相、国会冬季会期の冒頭でも貿易協定を強調。「人口の半分」と「世界経済の約半分」",
-    "description": "12月22日朝のリールから。モディ首相が12月21日の国会冬季会期冒頭で、米国・EU・カナダとの3協定と女性議席留保を並べて語った内容と、前日記事との違いを整理します。",
+    "description": "インドの国会冬季会期の初めに、モディ首相が貿易協定と女性の議席枠の成果を並べて語りました。女性への議席の割り当てとは何か、3つの協定が今どの段階にあるのかを説明します。",
     "sourceDate": "インド政府広報局（PIB）・Moneycontrol・The Hindu BusinessLine：2026年12月21日",
     "reel": {
       "id": "DhOgDveh9cO",
@@ -5455,7 +5455,7 @@ export const reelArticles = [
     "slug": "uae-fourth-antarctic-expedition-2026-12-22",
     "category": "環境・科学",
     "title": "UAE、第4回南極科学調査隊を派遣。45日間、ブルガリア基地で気候観測",
-    "description": "12月22日昼のリールから。UAEがエミレーツ極地プログラムで派遣した4人・45日間の南極調査について、隊員構成、過去2シーズンの設備、観測の狙いを整理します。",
+    "description": "アラブ首長国連邦（UAE）が4回目の南極調査隊を送りました。隊員4人がブルガリアの基地で45日間、気象や海面の変化を調べます。砂漠の国が南極を調べる理由も紹介します。",
     "sourceDate": "Gulf Today（WAM）・Dubai Eye 103.8（WAM）：2026年12月21日",
     "reel": {
       "id": "DhPJQLHhFqr",
@@ -5509,7 +5509,7 @@ export const reelArticles = [
     "slug": "fiji-general-election-constitutional-referendum-2027-2026-12-22",
     "category": "国際情勢",
     "title": "フィジー、2027年2月3日に総選挙と憲法国民投票を同日実施。史上初の同時投票",
-    "description": "12月22日夕方のリールから。フィジー大統領が総選挙と憲法改正国民投票の令状を発した経緯、投票日と設問、議会解散から投票までの日程を整理します。",
+    "description": "フィジーは2027年2月3日に、総選挙と憲法改正の国民投票を同じ日に行います。国民投票は国の歴史で初めて。問われる内容、立候補の締め切り、選挙までの日程をまとめます。",
     "sourceDate": "フィジー政府・フィジー選挙管理委員会：2026年12月21日／Reuters・The Fiji Times：12月22日",
     "reel": {
       "id": "DhPd2mLFCIm",
@@ -5571,7 +5571,7 @@ export const reelArticles = [
     "slug": "china-us-visa-restrictions-latin-america-2026-12-23",
     "category": "国際情勢",
     "title": "中国、米国のビザ制限9人に「根拠なし」と反発。対象は中南米・カリブ4カ国の9人",
-    "description": "12月23日朝のリールから。米国が中国共産党のために活動したとして中南米・カリブ4カ国の9人に科したビザ制限と、中国外務省の反論、対象者の否定を整理します。",
+    "description": "米国がパナマやジャマイカなど4か国の9人のビザを取り消し、中国が「根拠がない」と反発しました。中南米をめぐる米中の対立の背景と、名指しされた人の反論を解説します。",
     "sourceDate": "WION・Moneycontrol（AFP）：2026年12月22日",
     "reel": {
       "id": "DhRE2piKhsV",
@@ -5629,7 +5629,7 @@ export const reelArticles = [
     "slug": "nvidia-chips-iranian-drones-us-forces-2026-12-23",
     "category": "国際情勢",
     "title": "イラン製ドローンからNVIDIAチップ。1995年からの禁輸をすり抜け、東南アジア経由か",
-    "description": "12月23日昼のリールから。米軍を攻撃したイラン製ドローンにNVIDIAのJetsonチップが入っていたとするNYT報道と、流出経路、米議会の輸出管理強化を整理します。",
+    "description": "中東で回収されたイラン製ドローンから、NVIDIAの小型コンピューターが見つかったと報じられました。禁輸のはずの製品がどう渡ったのか、米議会が進める輸出規制の強化とあわせて説明します。",
     "sourceDate": "The New York Times報道を伝えたMoneycontrol・The Straits Times・New York Post：2026年12月22〜23日",
     "reel": {
       "id": "DhRuEFchwE3",
@@ -5687,7 +5687,7 @@ export const reelArticles = [
     "slug": "dp-world-cochin-2026-throughput-record-2026-12-23",
     "category": "経済",
     "title": "DP Worldコチン、2026年1〜11月で80.9万TEU。前年通年を上回り13.5％増",
-    "description": "12月23日夕方のリールから。インド・コチンのDP Worldコンテナターミナルが2026年1〜11月で前年通年の取扱量を超えた発表と、月間記録、能力増強を整理します。",
+    "description": "インド南部コチンの港で、コンテナの取扱量が2026年1〜11月に80.9万TEUと過去最高になりました。TEUとは何か、積み替え港としての役割、設備の増強の内容を解説します。",
     "sourceDate": "The Hindu BusinessLine・The Economic Times・Maritime Gateway：2026年12月22日",
     "reel": {
       "id": "DhSCpxjBo9n",
@@ -5749,7 +5749,7 @@ export const reelArticles = [
     "slug": "european-mistletoe-largest-assembled-genome-2026-12-24",
     "category": "環境・科学",
     "title": "ヨーロッパヤドリギ、約942億文字のゲノムでギネス記録。人の30倍超、細胞内にDNA約60メートル",
-    "description": "12月24日朝のリールから。ヨーロッパヤドリギが「染色体規模で解読・組み立てられた最大のゲノム」でギネス世界記録に認定された経緯と、最大のゲノムそのものとの違いを整理します。",
+    "description": "ヤドリギの一種が、染色体の単位まで組み立てられた最大のゲノムとしてギネス世界記録に認められました。約942億文字は人の30倍超。なぜこれほど大きいのか、何がわかるのかを紹介します。",
     "sourceDate": "Wellcome Sanger Institute・Guinness World Records：2026年12月23日",
     "reel": {
       "id": "DhTppNRBhJq",
@@ -5807,7 +5807,7 @@ export const reelArticles = [
     "slug": "india-unsc-secretary-general-deadlock-pollard-2026-12-24",
     "category": "国際情勢",
     "title": "国連事務総長選び、安保理が決められず暫定トップへ。インド「非常に残念」と改革要求",
-    "description": "12月24日昼のリールから。後任を決められない安全保障理事会へのインドの批判と、2027年1月から2カ月間だけ国連を率いる暫定事務総長キャサリン・ポラード氏の就任を整理します。",
+    "description": "次の国連事務総長が決まらず、2027年1月からキャサリン・ポラード氏が暫定で国連を率います。安全保障理事会が候補をしぼれなかった経緯、インドの批判、事務総長の選び方を解説します。",
     "sourceDate": "The Hindu・ANI：2026年12月24日",
     "reel": {
       "id": "DhUS2MIwZXD",
@@ -5865,7 +5865,7 @@ export const reelArticles = [
   "slug": "south-africa-lightning-soccer-tournament-2026-12-25",
   "category": "国際情勢",
   "title": "南アフリカのサッカー大会で落雷、6人死亡。負傷者数は報道で幅",
-  "description": "12月25日朝のリールから。南アフリカ・リンポポ州のスポーツ場で12月23日に落雷があり、6人が死亡しました。負傷者数の食い違いと、屋外スポーツの落雷対策を整理します。",
+  "description": "南アフリカ・リンポポ州のサッカー大会で2026年12月23日に落雷があり、6人が亡くなりました。負傷者数が報道で違う理由と、屋外スポーツで雷から身を守る方法をまとめます。",
   "sourceDate": "Al Jazeera・IOL：2026年12月23日",
   "reel": {
     "id": "DhWOcLow_Uo",
@@ -5919,7 +5919,7 @@ export const reelArticles = [
   "slug": "anis-lounifi-first-african-world-judo-champion-dies-2026-12-25",
   "category": "スポーツ",
   "title": "アフリカ初の柔道世界王者ルーニフィ氏が48歳で死去。2001年ミュンヘン60キロ級の金メダリスト",
-  "description": "12月25日昼のリールから。チュニジアのアニス・ルーニフィ氏が12月24日にベルギーで死去しました。アフリカ柔道史に残る2001年の世界選手権優勝を振り返ります。",
+  "description": "アフリカの選手として初めて柔道の世界王者になった、チュニジアのアニス・ルーニフィ氏が48歳で亡くなりました。2001年ミュンヘン大会60キロ級の優勝と、その功績を振り返ります。",
   "sourceDate": "Nessma・国際柔道連盟（IJF）殿堂ページ：2026年12月24日",
   "reel": {
     "id": "DhW3ozURmA5",
@@ -5973,7 +5973,7 @@ export const reelArticles = [
   "slug": "us-china-trade-truce-extension-2026-12-25",
   "category": "経済",
   "title": "米中、貿易休戦を6か月延長し2027年7月10日まで。関税低位とレアアース緩和を維持",
-  "description": "12月25日夕方のリールから。米中が貿易休戦を2027年7月10日まで6か月延長しました。合意の中身と、残るAIチップ規制の摩擦を整理します。",
+  "description": "米国と中国が、関税などの貿易休戦を2027年7月10日まで6か月延ばしました。低い関税とレアアースの輸出緩和はどう続くのか、残るAIチップ規制の火種とあわせて解説します。",
   "sourceDate": "AP・SCMP：2026年12月23〜24日",
   "reel": {
     "id": "DhXMWFcwoGV",
@@ -6031,7 +6031,7 @@ export const reelArticles = [
   "slug": "finland-russian-cruise-missile-shot-down-2026-12-26",
   "category": "国際情勢",
   "title": "フィンランドが撃墜した飛行物体、大統領「ロシアの巡航ミサイルの可能性が極めて高い」",
-  "description": "12月26日朝のリールから。フィンランド空軍が12月23日に撃墜した無人の飛行物体について、ストゥブ大統領がロシアの巡航ミサイルKh-101の可能性が極めて高いと述べました。分かっていることと、まだ確定していないことを整理します。",
+  "description": "フィンランド空軍が2026年12月23日に撃墜した飛行物体について、大統領がロシアの巡航ミサイルKh-101の可能性が極めて高いと述べました。確定していない点とNATOの対応を説明します。",
   "sourceDate": "AP・アルジャジーラ・Kyiv Independent：2026年12月23〜25日",
   "reel": {
     "id": "DhYzTQ2HjJA",
@@ -6093,7 +6093,7 @@ export const reelArticles = [
   "slug": "china-warns-us-export-controls-modernization-act-2026-12-26",
   "category": "経済",
   "title": "米国のAIチップ輸出規制法案に中国が「必ず対抗措置」。トランプ氏は署名の意向、休戦延長の直後に火種",
-  "description": "12月26日昼のリールから。米議会が可決した「2026年輸出管理近代化法案」について、トランプ大統領が署名の意向を示し、中国商務部が「国際的な供給網に大きな混乱を招く」と反発しました。法案の中身と中国の主張、今後の焦点を整理します。",
+  "description": "米議会が可決した「輸出管理近代化法案」は、AIチップの中国への流出を防ぐ内容です。中国商務部の反発、トランプ大統領の姿勢、延長されたばかりの貿易休戦への影響を解説します。",
   "sourceDate": "中国商務部（澎湃新聞掲載）・Axios・Tech Times：2026年12月24〜25日",
   "reel": {
     "id": "DhZcbwiyKFV",
@@ -6155,7 +6155,7 @@ export const reelArticles = [
   "slug": "clarence-munyai-south-africa-200m-record-holder-dies-2026-12-26",
   "category": "スポーツ",
   "title": "南アフリカの200m記録保持者クラレンス・ムニアイ氏が28歳で死去。19秒69の国内記録と歩み",
-  "description": "12月26日夕方のリールから。南アフリカ男子200mの国内記録保持者で、リオ・東京の両五輪に出場したクラレンス・ムニアイ氏が12月24日に28歳で亡くなりました。家族と南アフリカ陸上競技連盟の発表、記録の意味、まだ分かっていないことを整理します。",
+  "description": "陸上男子200メートルの南アフリカ記録（19秒69）を持つクラレンス・ムニアイ氏が28歳で亡くなりました。五輪2大会に出た歩みと記録の意味、家族と陸連の発表をまとめます。",
   "sourceDate": "家族の声明・南アフリカ陸上競技連盟（報道による）：2026年12月25日",
   "reel": {
     "id": "DhZxIcqM8_k",
@@ -6217,7 +6217,7 @@ export const reelArticles = [
   "slug": "drc-ebola-death-toll-tops-7000-2026-12-27",
   "category": "国際情勢",
   "title": "コンゴ民主共和国のエボラ死者が7000人を超える。感染者は約1万4000人、暴力が対応を阻む",
-  "description": "12月27日朝のリールから。コンゴ民主共和国で5月に宣言されたエボラ出血熱の流行で、死者が7021人に達しました。政府の最新データ、致死率の上昇、対応を難しくしている要因、明るい材料と未確認の点を整理します。",
+  "description": "コンゴ民主共和国のエボラ出血熱の流行で、死者が7000人を超えました。感染者は約1万4000人。致死率が上がった理由、対応を妨げる暴力、見えてきた明るい材料を解説します。",
   "sourceDate": "コンゴ民主共和国政府（保健省）のデータ（報道による）：2026年12月26日",
   "reel": {
     "id": "DhbYB8IuTXs",
@@ -6275,7 +6275,7 @@ export const reelArticles = [
   "slug": "brazil-porto-belo-nursing-home-fire-14-dead-2026-12-27",
   "category": "国際情勢",
   "title": "ブラジル南部の高齢者施設で火災、14人死亡。クリスマスの夜、サンタカタリーナ州ポルトベロで",
-  "description": "12月27日昼のリールから。ブラジル南部サンタカタリーナ州ポルトベロの高齢者施設で12月25日夜に火災が起き、入居者14人が亡くなりました。場所と経過、救助の状況、原因の調査について、現地報道で確認できたことを整理します。",
+  "description": "ブラジル南部ポルトベロの高齢者施設で2026年12月25日の夜に火災が起き、入居者14人が亡くなりました。火災の経過、救助の状況、原因の調査についてわかっていることをまとめます。",
   "sourceDate": "サンタカタリーナ州軍消防隊・現地当局の発表（報道による）：2026年12月25〜26日",
   "reel": {
     "id": "DhcBO8RgeA5",
@@ -6333,7 +6333,7 @@ export const reelArticles = [
   "slug": "lula-returns-to-davos-world-economic-forum-2027-2026-12-27",
   "category": "国際情勢",
   "title": "ブラジルのルラ大統領、2007年以来のダボス会議出席へ。4期目の始まりに語ること",
-  "description": "12月27日夕方のリールから。ブラジルのルラ大統領が、2027年1月の世界経済フォーラム年次総会（ダボス会議）に約20年ぶりに出席すると明らかにしました。本人の発言、背景にある経済の減速、確認できていない点を整理します。",
+  "description": "ブラジルのルラ大統領が2027年1月のダボス会議に、2007年以来約20年ぶりに出席します。出席を決めた理由と、4期目の始まりに直面する経済の減速を解説します。",
   "sourceDate": "ルラ大統領のライブ配信での発言（報道による）：2026年12月26日",
   "reel": {
     "id": "DhcV1T2ifZv",
@@ -6391,7 +6391,7 @@ export const reelArticles = [
   "slug": "cameroon-yaounde-stadium-crush-tiakola-concert-2026-12-28",
   "category": "国際情勢",
   "title": "カメルーン・ヤウンデの競技場で群衆事故、21人死亡。ラッパーTiakolaの公演前に",
-  "description": "12月28日朝のリールから。カメルーンの首都ヤウンデで、フランスのラッパーTiakola（ティアコラ）の公演を前に競技場の入口で群衆事故が起き、政府は暫定で21人死亡・31人負傷と発表しました。分かっていること、動画の不正確な点、まだ分からないことを整理します。",
+  "description": "カメルーンの首都ヤウンデで、ラッパーTiakolaの公演の前に競技場の入口で群衆事故が起き、21人が亡くなりました。政府の発表、当時の状況、まだわかっていないことをまとめます。",
   "sourceDate": "カメルーン首相府の発表（報道による）：2026年12月27日",
   "reel": {
     "id": "Dhd86ZJTkGM",
@@ -6449,7 +6449,7 @@ export const reelArticles = [
   "slug": "caricom-offers-to-mediate-us-cuba-tensions-2026-12-28",
   "category": "国際情勢",
   "title": "カリブ共同体（CARICOM）が米国とキューバの仲介を申し出。加盟国の足並みはそろわず",
-  "description": "12月28日昼のリールから。米国がキューバへの圧力を強めるなか、カリブ海の国々でつくるカリブ共同体（CARICOM）が12月27日、両国の「仲介役」を務める用意があると声明を出しました。声明の中身、動画の不正確な点、まだ分からないことを整理します。",
+  "description": "カリブ海の国々でつくるカリブ共同体（CARICOM）が、対立する米国とキューバの仲介を申し出ました。声明の内容、米国がキューバにかける圧力、加盟国の意見の違いを解説します。",
   "sourceDate": "CARICOMの声明（報道による）：2026年12月27日",
   "reel": {
     "id": "DhemCaKgZDn",
