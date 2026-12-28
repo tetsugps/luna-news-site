@@ -5544,5 +5544,67 @@ export const reelArticles = [
       "url": "https://afreeque.com/fr/news/la-bousculade-avant-le-concert-de-tiakola-a-yaounde-a-fait-21-morts"
     }
   ]
+},
+{
+  "type": "リールの詳しい解説",
+  "motif": "world",
+  "published": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "read": "3分",
+  "slug": "caricom-offers-to-mediate-us-cuba-tensions-2026-12-28",
+  "category": "国際情勢",
+  "title": "カリブ共同体（CARICOM）が米国とキューバの仲介を申し出。加盟国の足並みはそろわず",
+  "description": "12月28日昼のリールから。米国がキューバへの圧力を強めるなか、カリブ海の国々でつくるカリブ共同体（CARICOM）が12月27日、両国の「仲介役」を務める用意があると声明を出しました。声明の中身、動画の不正確な点、まだ分からないことを整理します。",
+  "sourceDate": "CARICOMの声明（報道による）：2026年12月27日",
+  "reel": {
+    "id": "DhemCaKgZDn",
+    "title": "米国とキューバの緊張が高まる",
+    "date": "2026-12-28",
+    "slot": "昼",
+    "contentId": "54773b9b-7f63-43e3-821f-43c14f08d551"
+  },
+  "correction": "訂正：動画の「中南米諸国が仲介を提案しました」は不正確です。仲介を申し出たのは、カリブ海の国々でつくるカリブ共同体（CARICOM）です。メキシコやブラジルなど中南米の大国が加わった提案ではありません。また、CARICOMの中でもトリニダード・トバゴは声明から距離を置くと表明し、ガイアナは立場を保留しており、加盟国すべてが賛成したわけではありません。確認日：2026年12月28日。",
+  "points": [
+    "カリブ共同体（CARICOM）は12月27日（日）の声明で、米国とキューバの間で「対話の仲介役」を務める用意があると表明した。緊張を和らげ、軍事衝突を避けることを目的に挙げている。",
+    "米国はキューバへの圧力を強めており、軍事介入の可能性も取りざたされている。CARICOMは「域外の勢力」に地域を不安定にする行動を控えるよう求めた。",
+    "トリニダード・トバゴは声明から距離を置き、ガイアナは立場を保留した。動画の「中南米諸国が提案」は不正確で、提案したのはCARICOM。米国とキューバの反応は12月28日時点で確認できていない。"
+  ],
+  "sections": [
+    [
+      "何が起きた？",
+      "カリブ海の国々でつくる地域機構カリブ共同体（CARICOM、正式加盟は15か国で、ジャマイカやハイチなどを含む）は12月27日（日）、声明を出しました。AP通信によると、CARICOMは米国とキューバの間で「対話の仲介役」を務め、緊張を和らげ、軍事衝突を避け、キューバの経済・政治の正常化につながる外交の流れをつくる用意があるとしています。AFP通信によると、声明はキューバの人々の苦境と、軍事行動が一般の市民に与える影響への懸念も示し、内政不干渉と主権の尊重を原則として挙げています。米国もキューバもCARICOMの加盟国ではありません。"
+    ],
+    [
+      "背景：強まる米国の圧力",
+      "AFP通信によると、米国は1月にベネズエラのマドゥロ大統領を拘束したあと、キューバへの石油の流れを事実上止めており、キューバは深刻な燃料・物資不足に陥っています。12月にはフロリダの基地に軍用機が集まっていると報じられ、トランプ大統領は12月24日（木）、軍事行動に踏み切るかどうかを「今後数週間で」決めると話しました。キューバのディアスカネル大統領は12月19日、米国との衝突は望まないとしつつ、攻撃されれば徹底的に抵抗すると述べ、26日にも屈しない考えを示しています。CARICOMは2月の首脳会議でもキューバへの人道支援を決め、首脳らは地域が両国の橋渡し役になれると発言していました。"
+    ],
+    [
+      "加盟国の足並みはそろわず",
+      "AP通信とAFP通信によると、トリニダード・トバゴは今回の声明から「距離を置く」と表明し、ガイアナは立場を「保留」しました。トリニダード・トバゴは数日前にキューバとの関係の格下げと外交官の引き揚げを発表しており、米国はこれを歓迎、キューバは批判していました。ガイアナは隣国ベネズエラとの領土問題で米国の支援を受けています。5月のCARICOM外相会議のキューバに関する声明でも、この2か国は距離を置いていました。動画は「中南米諸国が仲介を提案」としていますが、提案はCARICOMによるもので、加盟国の中でも意見が分かれています。"
+    ],
+    [
+      "まだ分かっていないこと",
+      "12月28日時点で、米国政府とキューバ政府がCARICOMの申し出にどう応じたかは、確認できた報道にありません。仲介がいつ、どのような形で行われるのかも示されていません。米国が軍事行動を取るかどうか、トランプ大統領の判断がどうなるかとあわせて、今後の発表を確かめる必要があります。"
+    ]
+  ],
+  "caveat": "確認日：2026年12月28日。CARICOMの声明の内容と加盟国の対応は、AP通信（Yahoo!ニュース掲載）とAFP通信（GMAニュース掲載）の報道によります。CARICOMの公式サイトに掲載された声明の原文は未確認です。2月の首脳会議と5月の外相会議の内容は、CARICOMの公式サイトと地域の報道によります。",
+  "sources": [
+    {
+      "name": "Yahoo News（AP）｜A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate（2026年12月27日・英語）",
+      "url": "https://www.yahoo.com/news/politics/articles/group-caribbean-nations-offers-mediate-164623733.html"
+    },
+    {
+      "name": "GMA News（AFP）｜Caribbean bloc offers to mediate between Cuba and the US（2026年12月28日・英語）",
+      "url": "https://gmanetwork.com/news/topstories/world/1013867/caribbean-bloc-offers-to-mediate-between-cuba-and-the-us/story"
+    },
+    {
+      "name": "Al Jazeera｜Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise（2026年12月19日・英語）",
+      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+    },
+    {
+      "name": "CARICOM｜CARICOM to send Humanitarian Supplies to Cuba（2026年2月・英語）",
+      "url": "https://caricom.org/?p=50878"
+    }
+  ]
 }
 ];
